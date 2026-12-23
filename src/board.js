@@ -11,31 +11,39 @@ paint();
 let jobs = [], shown = 50, draw = () => {};
 if (form) {
   const list = $('#list'), more = $('#more'), count = $('#count'), chips = [...document.querySelectorAll('#cats button')];
-  let cat = '';
-  const FIELDS = ['q', 'level', 'area', 'min', 'sort'];
+  let cat = '', firms = new Set();
+  const PAY = { low: h => h <= 150000, mid: h => h > 150000 && h < 200000, high: h => h >= 200000 }, inUS = j => j.areas.includes('us');
+  const inArea = (j, a) => a === 'remote' ? j.work === 'Remote' : a === 'remote-us' ? j.work === 'Remote' && inUS(j) : j.areas.includes(a);
+  const FIELDS = ['q', 'level', 'area', 'pay', 'sort'];
   const url = new URLSearchParams(location.search);
   FIELDS.forEach(f => { if (url.has(f)) form[f].value = url.get(f); }); FIELDS.slice(1).forEach(f => { if (form[f].selectedIndex < 0) form[f].selectedIndex = 0; });
   cat = chips.some(c => c.dataset.cat === url.get('cat')) ? url.get('cat') : '';
-  form.remote.checked = url.has('remote');
+  if (url.has('remote') && !url.has('area')) form.area.value = 'remote'; // links from before Remote moved into Location
+  const names = new Set([...form.company.options].map(o => o.value).filter(Boolean)); url.getAll('company').forEach(c => { if (names.has(c)) firms.add(c); });
+  const picked = $('#picked'), showFirms = () => {
+    form.company.value = ''; form.company.options[0].textContent = firms.size ? 'Add another company' : 'Any company'; picked.hidden = !firms.size;
+    picked.replaceChildren(...[...firms].map(c => { const b = document.createElement('button'); b.type = 'button'; b.textContent = c; b.setAttribute('aria-label', `Remove ${c}`); b.addEventListener('click', () => { firms.delete(c); showFirms(); draw(true); (picked.querySelector('button') || form.company).focus(); }); return b; }));
+  };
+  showFirms();
   draw = reset => {
     if (reset) shown = 50;
-    const words = form.q.value.toLowerCase().split(/\s+/).filter(Boolean), min = +form.min.value;
+    const words = form.q.value.toLowerCase().split(/\s+/).filter(Boolean), inPay = PAY[form.pay.value];
     const base = jobs.filter(j => words.every(w => j.s.includes(w)) && (!form.level.value || j.level === form.level.value || (form.level.value === 'none' && !j.level))
-      && (!form.area.value || j.areas.includes(form.area.value)) && (!min || (j.pay?.cur === '$' && j.pay.hi >= min)) && (!form.remote.checked || j.work === 'Remote') && (!form.saved.checked || saved.has(id(j))));
+      && (!form.area.value || inArea(j, form.area.value)) && (!firms.size || firms.has(j.company)) && (!inPay || (j.pay?.cur === '$' && inPay(j.pay.hi))) && (!form.saved.checked || saved.has(id(j))));
     const hits = base.filter(j => !cat || j.cat === cat);
     if (form.sort.value === 'pay') hits.sort((a, b) => (b.pay?.cur === '$' ? b.pay.hi : 0) - (a.pay?.cur === '$' ? a.pay.hi : 0));
     chips.forEach(c => { c.setAttribute('aria-pressed', c.dataset.cat === cat); c.querySelector('i').textContent = c.dataset.cat ? base.filter(j => j.cat === c.dataset.cat).length : base.length; });
     list.innerHTML = hits.slice(0, shown).map(j => row(j, saved.has(id(j)))).join('') || `<li class="none"><b>No roles match all of that.</b> ${form.saved.checked && !saved.size ? 'You haven’t saved any roles yet.' : 'Try removing a filter.'} <button type="button" id="clear">Clear filters</button></li>`;
     count.textContent = `${hits.length.toLocaleString('en-US')} ${hits.length === 1 ? 'role' : 'roles'}`;
     more.hidden = hits.length <= shown;
-    const p = new URLSearchParams(); FIELDS.forEach(f => { if (form[f].value && form[f].value !== 'new') p.set(f, form[f].value); }); if (cat) p.set('cat', cat); if (form.remote.checked) p.set('remote', '1');
+    const p = new URLSearchParams(); FIELDS.forEach(f => { if (form[f].value && form[f].value !== 'new') p.set(f, form[f].value); }); if (cat) p.set('cat', cat); firms.forEach(c => p.append('company', c));
     history.replaceState(null, '', (p.size ? '?' + p : location.pathname) + location.hash);
   };
   const pick = c => { cat = c; draw(true); };
   chips.forEach(c => c.addEventListener('click', () => pick(cat === c.dataset.cat ? '' : c.dataset.cat)));
-  form.addEventListener('input', () => draw(true)); form.addEventListener('submit', e => { e.preventDefault(); draw(true); });
+  form.addEventListener('input', e => { if (e.target === form.company) { if (form.company.value) firms.add(form.company.value); showFirms(); } draw(true); }); form.addEventListener('submit', e => { e.preventDefault(); draw(true); });
   more.addEventListener('click', () => { const n = shown; shown += 50; draw(); list.children[n]?.querySelector('a').focus(); });
-  list.addEventListener('click', e => { if (e.target.id === 'clear') { form.reset(); form.q.value = ''; pick(''); form.q.focus(); } });
+  list.addEventListener('click', e => { if (e.target.id === 'clear') { form.reset(); form.q.value = ''; firms.clear(); showFirms(); pick(''); form.q.focus(); } });
   fetch('/jobs.json').then(r => r.ok ? r.json() : Promise.reject()).then(d => {
     jobs = d; jobs.forEach(j => j.s = [j.title, j.company, j.places.join(' '), j.level, j.work, j.about, (j.tags || []).join(' '), j.sk || ''].join(' ').toLowerCase()); draw(true);
     const good = jobs.filter(j => j.pay?.cur === '$' && j.title.length < 46 && !['business', 'product'].includes(j.cat)), b = $('#badge');
