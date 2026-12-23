@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T10:54:32.119Z",
+ "checked": "2026-12-23T17:00:23.438Z",
  "jobs": [
   {
    "feed": "ashby/brinc",
@@ -93,6 +93,94 @@
    "read": true,
    "skills": [],
    "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "feed": "ashby/wayve",
+   "id": "729822bd-d787-4010-bd4d-f662fdfed8eb",
+   "company": "Wayve",
+   "title": "Engineering Manager, Model Development Platform",
+   "cat": "software",
+   "level": "Manager",
+   "url": "https://jobs.ashbyhq.com/wayve/729822bd-d787-4010-bd4d-f662fdfed8eb",
+   "posted": "2026-12-23",
+   "places": [
+    "London, UK",
+    "Herzliya, Israel"
+   ],
+   "areas": [
+    "uk"
+   ],
+   "work": "Hybrid",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "k8s"
+   ],
+   "years": 8,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "feed": "greenhouse/nuro",
+   "id": "8510370",
+   "company": "Nuro",
+   "title": "Director of Product, Autonomy",
+   "cat": "autonomy",
+   "level": "Director and up",
+   "url": "https://nuro.ai/careersitem?gh_jid=8510370",
+   "posted": "2026-12-23",
+   "places": [
+    "Mountain View, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 213480,
+    "hi": 319720,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 10,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "feed": "ashby/skydio",
+   "id": "96b6b9e3-38d6-4af2-a083-d4a200c93f61",
+   "company": "Skydio",
+   "title": "Senior Manager, Industry Marketing (Physical Site Security)",
+   "cat": "business",
+   "level": "Senior and lead",
+   "url": "https://jobs.ashbyhq.com/skydio/96b6b9e3-38d6-4af2-a083-d4a200c93f61",
+   "posted": "2026-12-23",
+   "places": [
+    "San Mateo, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "Hybrid",
+   "pay": {
+    "lo": 150000,
+    "hi": 220000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 8,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-23"
@@ -4137,7 +4225,7 @@
    "feed": "lever/brightmachines",
    "id": "ec401469-93a4-4202-bf93-848136521d29",
    "company": "Bright Machines",
-   "title": "UX Lead",
+   "title": "UX Lead, CAD & Industrial Software",
    "cat": "product",
    "level": "Senior and lead",
    "url": "https://jobs.lever.co/brightmachines/ec401469-93a4-4202-bf93-848136521d29",
@@ -25447,35 +25535,6 @@
    "firstSeen": "2026-11-06"
   },
   {
-   "feed": "greenhouse/locusrobotics",
-   "id": "5271052007",
-   "company": "Locus Robotics",
-   "title": "Customer Success Manager",
-   "cat": "business",
-   "level": "",
-   "url": "https://job-boards.greenhouse.io/locusrobotics/jobs/5271052007",
-   "posted": "2026-11-06",
-   "places": [
-    "United States"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 90000,
-    "hi": 140000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-06"
-  },
-  {
    "feed": "greenhouse/apptronik",
    "id": "6251384004",
    "company": "Apptronik",
@@ -30098,7 +30157,7 @@
    "url": "https://boards.greenhouse.io/pathrobotics/jobs/8925897002?gh_jid=8925897002",
    "posted": "2026-10-30",
    "places": [
-    "Columbus, OH"
+    "Columbus, Ohio, United States"
    ],
    "areas": [
     "us"
@@ -46778,12 +46837,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "7540809",
+   "id": "8209835",
    "company": "Waymo",
    "title": "Staff Tech Lead Software Engineer, Vehicle Realism Platform",
    "cat": "software",
    "level": "Staff and principal",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7540809",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8209835",
    "posted": "2026-09-18",
    "places": [
     "Mountain View, CA",
@@ -46804,10 +46863,10 @@
    "skills": [
     "cpp"
    ],
-   "years": null,
+   "years": 6,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-09-18"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "greenhouse/waymo",
@@ -53837,33 +53896,6 @@
    "read": true,
    "skills": [],
    "years": 10,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-17"
-  },
-  {
-   "feed": "greenhouse/agilityrobotics",
-   "id": "6139722004",
-   "company": "Agility Robotics",
-   "title": "Vice President, Strategic Program Management Office (SPMO)",
-   "cat": "product",
-   "level": "Director and up",
-   "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6139722004",
-   "posted": "2026-08-17",
-   "places": [
-    "Remote"
-   ],
-   "areas": [],
-   "work": "Remote",
-   "pay": {
-    "lo": 250000,
-    "hi": 390000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 12,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-08-17"
