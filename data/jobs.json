@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T04:01:29.797Z",
+ "checked": "2026-12-23T10:54:32.119Z",
  "jobs": [
   {
    "feed": "ashby/brinc",
@@ -32,6 +32,40 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-09-08"
+  },
+  {
+   "feed": "greenhouse/apptronik",
+   "id": "5801942004",
+   "company": "Apptronik",
+   "title": "Staff Wire Harness Engineer",
+   "cat": "electrical",
+   "level": "Staff and principal",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/5801942004?gh_jid=5801942004",
+   "posted": "2026-12-23",
+   "places": [
+    "Austin, TX",
+    "Sunnyvale, CA"
+   ],
+   "areas": [
+    "tx",
+    "us",
+    "bay"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 208000,
+    "hi": 260000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "solidworks"
+   ],
+   "years": 8,
+   "phd": false,
+   "openings": 2,
+   "firstSeen": "2026-02-11"
   },
   {
    "feed": "ashby/skydio",
@@ -152,9 +186,9 @@
    "feed": "lever/zoox",
    "id": "3b81d348-80e3-4b68-8246-fc2bb432fa3b",
    "company": "Zoox",
-   "title": "Service Center Manager",
+   "title": "Senior Service Center Manager",
    "cat": "business",
-   "level": "",
+   "level": "Senior and lead",
    "url": "https://jobs.lever.co/zoox/3b81d348-80e3-4b68-8246-fc2bb432fa3b",
    "posted": "2026-12-22",
    "places": [
@@ -6698,42 +6732,6 @@
    "read": true,
    "skills": [],
    "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "feed": "lever/dexterity",
-   "id": "a22f14ba-7c18-4c85-89d3-5841fb42f0a7",
-   "company": "Dexterity",
-   "title": "Sr. Robotics Engineer",
-   "cat": "controls",
-   "level": "Senior and lead",
-   "url": "https://jobs.lever.co/dexterity/a22f14ba-7c18-4c85-89d3-5841fb42f0a7",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 185000,
-    "hi": 245000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "rl",
-    "imitation",
-    "planning"
-   ],
-   "years": 5,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-14"
@@ -62557,21 +62555,21 @@
   },
   {
    "feed": "greenhouse/apptronik",
-   "id": "6111745004",
+   "id": "6111750004",
    "company": "Apptronik",
    "title": "Staff Electrical Engineer - Compute",
    "cat": "electrical",
    "level": "Staff and principal",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6111745004?gh_jid=6111745004",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6111750004?gh_jid=6111750004",
    "posted": "2026-07-08",
    "places": [
-    "Austin, TX",
-    "Sunnyvale, CA"
+    "Sunnyvale, CA",
+    "Austin, TX"
    ],
    "areas": [
-    "tx",
+    "bay",
     "us",
-    "bay"
+    "tx"
    ],
    "work": "",
    "pay": {
@@ -62589,7 +62587,7 @@
    "years": 10,
    "phd": true,
    "openings": 2,
-   "firstSeen": "2026-07-08"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "lever/zoox",
@@ -72493,34 +72491,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-02-12"
-  },
-  {
-   "feed": "greenhouse/apptronik",
-   "id": "5801942004",
-   "company": "Apptronik",
-   "title": "Staff Wire Harness Engineer",
-   "cat": "electrical",
-   "level": "Staff and principal",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/5801942004?gh_jid=5801942004",
-   "posted": "2026-02-11",
-   "places": [
-    "Austin, TX"
-   ],
-   "areas": [
-    "tx",
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "solidworks"
-   ],
-   "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-02-11"
   },
   {
    "feed": "greenhouse/waymo",
