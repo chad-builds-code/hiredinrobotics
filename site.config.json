@@ -1,1 +1,8 @@
-{ "domain": "hiredinrobotics.com", "name": "Hired in Robotics", "forms": "hello@trainmachines.com", "contact": "" }
+{
+  "domain": "hiredinrobotics.com",
+  "name": "Hired in Robotics",
+  "forms": "hello@trainmachines.com",
+  "contact": "hello@trainmachines.com",
+  "googleVerification": "",
+  "indexNowKey": "5be33933c7e6bb65b5ade137cf4545ae"
+}

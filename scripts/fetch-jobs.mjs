@@ -1,6 +1,7 @@
 // Pulls open postings from each company's public hiring feed into data/jobs.json.
 import { readFile, writeFile } from 'node:fs/promises';
 import { classify, level, areas, cleanPlace, usPerson, payFromText } from './classify.mjs';
+import { skillsIn, years, phd } from './skills.mjs';
 const root = new URL('../', import.meta.url);
 const companies = JSON.parse(await readFile(new URL('data/companies.json', root)));
 const previous = await readFile(new URL('data/jobs.json', root), 'utf8').then(JSON.parse, () => ({ jobs: [] }));
@@ -79,7 +80,7 @@ await Promise.all(Array.from({ length: 14 }, async () => {
       const places = [...new Set(j.places.map(cleanPlace).filter(Boolean))];
       jobs.push({ feed: c.feed, id: j.id, company: c.name, title: j.title.replace(/\s+/g, ' ').trim(), cat, level: level(j.title), url: j.url, posted: j.posted.slice(0, 10), places,
         areas: areas(places), work: j.remote || j.places.some(p => /\bremote\b/i.test(p)) || /\bremote\b/i.test(j.title) ? 'Remote' : j.hybrid || j.places.some(p => /hybrid/i.test(p)) ? 'Hybrid' : '',
-        pay: pay && { lo: pay.lo, hi: pay.hi, cur: pay.cur }, usPerson: usPerson(j.text) });
+        pay: pay && { lo: pay.lo, hi: pay.hi, cur: pay.cur }, usPerson: usPerson(j.text), read: (j.text || '').length > 300, skills: skillsIn(j.text), years: years(j.text), phd: phd(j.text) });
     }
   }
 }));

@@ -37,7 +37,7 @@ if (form) {
   more.addEventListener('click', () => { const n = shown; shown += 50; draw(); list.children[n]?.querySelector('a').focus(); });
   list.addEventListener('click', e => { if (e.target.id === 'clear') { form.reset(); form.q.value = ''; pick(''); form.q.focus(); } });
   fetch('/jobs.json').then(r => r.ok ? r.json() : Promise.reject()).then(d => {
-    jobs = d; jobs.forEach(j => j.s = [j.title, j.company, j.places.join(' '), j.level, j.work, j.about].join(' ').toLowerCase()); draw(true);
+    jobs = d; jobs.forEach(j => j.s = [j.title, j.company, j.places.join(' '), j.level, j.work, j.about, (j.tags || []).join(' '), j.sk || ''].join(' ').toLowerCase()); draw(true);
     const good = jobs.filter(j => j.pay?.cur === '$' && j.title.length < 46 && !['business', 'product'].includes(j.cat)), b = $('#badge');
     $('#next')?.addEventListener('click', () => {
       const j = good[Math.floor(Math.random() * good.length)]; b.href = j.url;
@@ -46,6 +46,7 @@ if (form) {
     }); if ($('#next')) $('#next').disabled = false;
   }).catch(() => { count.textContent = 'Search couldn’t load. Refresh to try again.'; });
 }
+document.querySelectorAll('[data-need]').forEach(a => a.addEventListener('click', () => { $('#need').value = a.dataset.need; }));
 document.querySelectorAll('form.send').forEach(f => f.addEventListener('submit', async e => {
   e.preventDefault(); const out = f.querySelector('output'), b = f.querySelector('button');
   if (!f.dataset.to) { out.textContent = 'This form isn’t connected yet, so nothing was sent.'; return; }
