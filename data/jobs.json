@@ -1,6 +1,32 @@
 {
- "checked": "2026-12-23T03:47:09.954Z",
+ "checked": "2026-12-23T03:55:11.426Z",
  "jobs": [
+  {
+   "feed": "ashby/brinc",
+   "id": "4ffc380f-5194-4475-ae00-141b5c8b41bc",
+   "company": "BRINC",
+   "title": "Senior Electrical Engineer, Hardware",
+   "cat": "electrical",
+   "level": "Senior and lead",
+   "url": "https://jobs.ashbyhq.com/brinc/4ffc380f-5194-4475-ae00-141b5c8b41bc",
+   "posted": "2026-12-23",
+   "places": [
+    "Seattle, WA"
+   ],
+   "areas": [
+    "sea",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 110000,
+    "hi": 230000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "openings": 1,
+   "firstSeen": "2026-09-08"
+  },
   {
    "feed": "ashby/skydio",
    "id": "6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84",
@@ -4026,26 +4052,26 @@
   },
   {
    "feed": "greenhouse/auterion",
-   "id": "8989541002",
+   "id": "8989545002",
    "company": "Auterion",
    "title": "Event Coordinator",
    "cat": "business",
    "level": "",
-   "url": "https://auterion.com/company/careers-open-position/8989541002?gh_jid=8989541002",
+   "url": "https://auterion.com/company/careers-open-position/8989545002?gh_jid=8989545002",
    "posted": "2026-12-16",
    "places": [
-    "Arlington, VA",
-    "Munich, DE"
+    "Munich, DE",
+    "Arlington, VA"
    ],
    "areas": [
-    "us",
-    "eu"
+    "eu",
+    "us"
    ],
    "work": "",
    "pay": null,
    "usPerson": false,
    "openings": 2,
-   "firstSeen": "2026-12-16"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "ashby/machina-labs",
@@ -6546,27 +6572,6 @@
   },
   {
    "feed": "greenhouse/pathrobotics",
-   "id": "8945240002",
-   "company": "Path Robotics",
-   "title": "Mechanical Engineer",
-   "cat": "mechanical",
-   "level": "",
-   "url": "https://boards.greenhouse.io/pathrobotics/jobs/8945240002?gh_jid=8945240002",
-   "posted": "2026-12-10",
-   "places": [
-    "Columbus, OH"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "openings": 2,
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "feed": "greenhouse/pathrobotics",
    "id": "8956354002",
    "company": "Path Robotics",
    "title": "Head of Production - HYPR",
@@ -6608,6 +6613,27 @@
    "usPerson": true,
    "openings": 1,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "feed": "greenhouse/pathrobotics",
+   "id": "8981161002",
+   "company": "Path Robotics",
+   "title": "Mechanical Engineer",
+   "cat": "mechanical",
+   "level": "",
+   "url": "https://boards.greenhouse.io/pathrobotics/jobs/8981161002?gh_jid=8981161002",
+   "posted": "2026-12-10",
+   "places": [
+    "Columbus, OH"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "openings": 2,
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "greenhouse/maymobility",
@@ -7227,29 +7253,6 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8471762",
-   "company": "Waymo",
-   "title": "Software Engineer",
-   "cat": "software",
-   "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8471762",
-   "posted": "2026-12-09",
-   "places": [
-    "PERM - N/A"
-   ],
-   "areas": [],
-   "work": "",
-   "pay": {
-    "lo": 205000,
-    "hi": 215000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "openings": 5,
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "feed": "greenhouse/waymo",
    "id": "8472088",
    "company": "Waymo",
    "title": "Systems Test Engineer",
@@ -7270,6 +7273,29 @@
    "usPerson": false,
    "openings": 1,
    "firstSeen": "2026-12-09"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8472128",
+   "company": "Waymo",
+   "title": "Software Engineer",
+   "cat": "software",
+   "level": "",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8472128",
+   "posted": "2026-12-09",
+   "places": [
+    "PERM - N/A"
+   ],
+   "areas": [],
+   "work": "",
+   "pay": {
+    "lo": 205000,
+    "hi": 215000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "openings": 5,
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "greenhouse/waymo",
@@ -16471,35 +16497,6 @@
    "firstSeen": "2026-11-17"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "7456936",
-   "company": "Waymo",
-   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-   "cat": "learning",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7456936",
-   "posted": "2026-11-17",
-   "places": [
-    "Mountain View, CA",
-    "San Francisco, CA",
-    "Pittsburgh, PA"
-   ],
-   "areas": [
-    "bay",
-    "pgh",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 213000,
-    "hi": 263000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "openings": 2,
-   "firstSeen": "2026-11-17"
-  },
-  {
    "feed": "ashby/dyna-robotics",
    "id": "7c33b1a8-f4cc-4150-9caa-049d7ca87987",
    "company": "Dyna Robotics",
@@ -16622,6 +16619,35 @@
    "usPerson": false,
    "openings": 1,
    "firstSeen": "2026-11-17"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8380137",
+   "company": "Waymo",
+   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
+   "cat": "learning",
+   "level": "Senior and lead",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
+   "posted": "2026-11-17",
+   "places": [
+    "Mountain View, CA",
+    "San Francisco, CA",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "bay",
+    "us",
+    "pgh"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 213000,
+    "hi": 263000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "openings": 2,
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "greenhouse/waymo",
@@ -23650,22 +23676,22 @@
   },
   {
    "feed": "greenhouse/formic",
-   "id": "4726219006",
+   "id": "4726216006",
    "company": "Formic",
    "title": "Automation Sales Manager",
    "cat": "business",
    "level": "",
-   "url": "https://job-boards.greenhouse.io/formic/jobs/4726219006",
+   "url": "https://job-boards.greenhouse.io/formic/jobs/4726216006",
    "posted": "2026-10-30",
    "places": [
-    "Ohio",
-    "Indiana",
     "Michigan",
-    "Kentucky"
+    "Kentucky",
+    "Indiana",
+    "Ohio"
    ],
    "areas": [
-    "us",
-    "mi"
+    "mi",
+    "us"
    ],
    "work": "",
    "pay": {
@@ -23675,7 +23701,7 @@
    },
    "usPerson": false,
    "openings": 4,
-   "firstSeen": "2026-10-30"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "ashby/1x",
@@ -26173,12 +26199,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8247216",
+   "id": "8247352",
    "company": "Waymo",
    "title": "People Strategy Manager",
    "cat": "business",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247352",
    "posted": "2026-10-26",
    "places": [
     "Mountain View, CA",
@@ -26190,13 +26216,13 @@
    ],
    "work": "",
    "pay": {
-    "lo": 190000,
-    "hi": 234000,
+    "lo": 159000,
+    "hi": 196000,
     "cur": "$"
    },
    "usPerson": false,
    "openings": 2,
-   "firstSeen": "2026-10-26"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "ashby/1x",
@@ -29723,22 +29749,22 @@
   },
   {
    "feed": "greenhouse/motional",
-   "id": "8033974003",
+   "id": "8034478003",
    "company": "Motional",
    "title": "Senior Onboard Vehicle Network Engineer",
    "cat": "software",
    "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8033974003#/8033974003",
+   "url": "https://motional.com/open-positions/?gh_jid=8034478003#/8034478003",
    "posted": "2026-10-15",
    "places": [
+    "Pittsburgh, PA",
     "Boston, MA",
-    "Las Vegas, Nevada",
-    "Pittsburgh, PA"
+    "Las Vegas, Nevada"
    ],
    "areas": [
-    "boston",
+    "pgh",
     "us",
-    "pgh"
+    "boston"
    ],
    "work": "",
    "pay": {
@@ -29748,7 +29774,7 @@
    },
    "usPerson": false,
    "openings": 3,
-   "firstSeen": "2026-10-15"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "greenhouse/flyzipline",
@@ -36545,21 +36571,21 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8231377",
+   "id": "8044544",
    "company": "Waymo",
    "title": "Network Operations Manager",
    "cat": "software",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8231377",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8044544",
    "posted": "2026-09-24",
    "places": [
-    "Austin, TX",
-    "Mountain View CA"
+    "Mountain View CA",
+    "Austin, TX"
    ],
    "areas": [
-    "tx",
+    "bay",
     "us",
-    "bay"
+    "tx"
    ],
    "work": "",
    "pay": {
@@ -36569,7 +36595,7 @@
    },
    "usPerson": false,
    "openings": 2,
-   "firstSeen": "2026-09-24"
+   "firstSeen": "2026-12-23"
   },
   {
    "feed": "ashby/physicalintelligence",
@@ -39481,32 +39507,6 @@
    "pay": {
     "lo": 219000,
     "hi": 315000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "openings": 1,
-   "firstSeen": "2026-09-08"
-  },
-  {
-   "feed": "ashby/brinc",
-   "id": "4ffc380f-5194-4475-ae00-141b5c8b41bc",
-   "company": "BRINC",
-   "title": "Senior Electrical Engineer, Hardware",
-   "cat": "electrical",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/brinc/4ffc380f-5194-4475-ae00-141b5c8b41bc",
-   "posted": "2026-09-08",
-   "places": [
-    "Seattle, WA"
-   ],
-   "areas": [
-    "sea",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 110000,
-    "hi": 230000,
     "cur": "$"
    },
    "usPerson": false,
