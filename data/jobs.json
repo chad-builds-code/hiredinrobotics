@@ -1,6 +1,35 @@
 {
- "checked": "2026-12-24T10:58:26.782Z",
+ "checked": "2026-12-25T10:54:01.245Z",
  "jobs": [
+  {
+   "feed": "ashby/brinc",
+   "id": "c889bede-9d41-41c2-9f20-2d0c0bf0cac1",
+   "company": "BRINC",
+   "title": "Account Executive, Fire/EMS",
+   "cat": "business",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/brinc/c889bede-9d41-41c2-9f20-2d0c0bf0cac1",
+   "posted": "2026-12-25",
+   "places": [
+    "Remote (Select Territories, USA)"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "Remote",
+   "pay": {
+    "lo": 80000,
+    "hi": 160000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-25"
+  },
   {
    "feed": "ashby/sereact",
    "id": "1b4b0518-d6ed-4bbb-8af8-9a80ea695ba9",
@@ -62,6 +91,42 @@
    "firstSeen": "2026-12-24"
   },
   {
+   "feed": "lever/anybotics",
+   "id": "33498bd9-d81b-415c-bad9-50c936269faf",
+   "company": "ANYbotics",
+   "title": "(Senior) Field Engineer, Industrial Robotics",
+   "cat": "field",
+   "level": "Senior and lead",
+   "url": "https://jobs.lever.co/anybotics/33498bd9-d81b-415c-bad9-50c936269faf",
+   "posted": "2026-12-24",
+   "places": [
+    "San Francisco, CA",
+    "Zurich",
+    "Dubai",
+    "Riyadh"
+   ],
+   "areas": [
+    "bay",
+    "us",
+    "eu"
+   ],
+   "work": "Hybrid",
+   "pay": {
+    "lo": 110000,
+    "hi": 128000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "linux"
+   ],
+   "years": null,
+   "phd": false,
+   "openings": 3,
+   "firstSeen": "2026-11-12"
+  },
+  {
    "feed": "ashby/sereact",
    "id": "428bea56-7c40-48c0-8990-2777c31e6e7e",
    "company": "Sereact",
@@ -88,6 +153,123 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "feed": "ashby/brinc",
+   "id": "45f74d65-e988-4c3d-8458-2d9548d438e9",
+   "company": "BRINC",
+   "title": "Electrical Engineer, Hardware",
+   "cat": "electrical",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/brinc/45f74d65-e988-4c3d-8458-2d9548d438e9",
+   "posted": "2026-12-24",
+   "places": [
+    "Seattle, WA"
+   ],
+   "areas": [
+    "sea",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 140000,
+    "hi": 190000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "can",
+    "altium"
+   ],
+   "years": 4,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "ashby/brinc",
+   "id": "4ffc380f-5194-4475-ae00-141b5c8b41bc",
+   "company": "BRINC",
+   "title": "Senior Electrical Engineer, Hardware",
+   "cat": "electrical",
+   "level": "Senior and lead",
+   "url": "https://jobs.ashbyhq.com/brinc/4ffc380f-5194-4475-ae00-141b5c8b41bc",
+   "posted": "2026-12-24",
+   "places": [
+    "Seattle, WA"
+   ],
+   "areas": [
+    "sea",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 170000,
+    "hi": 230000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "fpga"
+   ],
+   "years": 8,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-09-08"
+  },
+  {
+   "feed": "ashby/sereact",
+   "id": "5de34d82-8103-4b4b-8f30-e1c918db5959",
+   "company": "Sereact",
+   "title": "People Ops Specialist (m/f/d)",
+   "cat": "business",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/sereact/5de34d82-8103-4b4b-8f30-e1c918db5959",
+   "posted": "2026-12-24",
+   "places": [
+    "Stuttgart Schockenriedstr. 17",
+    "Germany"
+   ],
+   "areas": [
+    "eu"
+   ],
+   "work": "Hybrid",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 2,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "feed": "greenhouse/apptronik",
+   "id": "6306715004",
+   "company": "Apptronik",
+   "title": "Senior HR Business Partner",
+   "cat": "business",
+   "level": "Senior and lead",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6306715004?gh_jid=6306715004",
+   "posted": "2026-12-24",
+   "places": [
+    "Sunnyvale, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/brinc",
@@ -352,38 +534,6 @@
    "firstSeen": "2026-12-24"
   },
   {
-   "feed": "ashby/brinc",
-   "id": "4ffc380f-5194-4475-ae00-141b5c8b41bc",
-   "company": "BRINC",
-   "title": "Senior Electrical Engineer, Hardware",
-   "cat": "electrical",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/brinc/4ffc380f-5194-4475-ae00-141b5c8b41bc",
-   "posted": "2026-12-23",
-   "places": [
-    "Seattle, WA"
-   ],
-   "areas": [
-    "sea",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 110000,
-    "hi": 230000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "fpga"
-   ],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-09-08"
-  },
-  {
    "feed": "greenhouse/apptronik",
    "id": "5801942004",
    "company": "Apptronik",
@@ -540,22 +690,22 @@
   },
   {
    "feed": "greenhouse/motional",
-   "id": "8242615003",
+   "id": "8242613003",
    "company": "Motional",
    "title": "Senior Commercial Partnerships Manager, Fleet Partnerships",
    "cat": "business",
    "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8242615003#/8242615003",
+   "url": "https://motional.com/open-positions/?gh_jid=8242613003#/8242613003",
    "posted": "2026-12-23",
    "places": [
+    "Pittsburgh, PA",
     "Las Vegas, Nevada",
-    "Boston, MA",
-    "Pittsburgh, PA"
+    "Boston, MA"
    ],
    "areas": [
+    "pgh",
     "us",
-    "boston",
-    "pgh"
+    "boston"
    ],
    "work": "",
    "pay": {
@@ -569,7 +719,7 @@
    "years": 8,
    "phd": false,
    "openings": 3,
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "greenhouse/motional",
@@ -1055,9 +1205,9 @@
    "feed": "ashby/robco",
    "id": "0b0204db-7b59-41c1-8e5a-7731099708bc",
    "company": "RobCo",
-   "title": "(Senior) Robotics Software / Forward Deployed Engineer (US)",
+   "title": "Forward Deployed Engineer – Robotics & Physical AI",
    "cat": "field",
-   "level": "Senior and lead",
+   "level": "",
    "url": "https://jobs.ashbyhq.com/robco/0b0204db-7b59-41c1-8e5a-7731099708bc",
    "posted": "2026-12-22",
    "places": [
@@ -4313,8 +4463,8 @@
    "posted": "2026-12-17",
    "places": [
     "Sunnyvale, CA",
-    "Austin, TX",
-    "Remote"
+    "Remote",
+    "Austin, TX"
    ],
    "areas": [
     "bay",
@@ -5909,20 +6059,20 @@
   },
   {
    "feed": "greenhouse/auterion",
-   "id": "8989541002",
+   "id": "8989545002",
    "company": "Auterion",
    "title": "Event Coordinator",
    "cat": "business",
    "level": "",
-   "url": "https://auterion.com/company/careers-open-position/8989541002?gh_jid=8989541002",
+   "url": "https://auterion.com/company/careers-open-position/8989545002?gh_jid=8989545002",
    "posted": "2026-12-16",
    "places": [
-    "Arlington, VA",
-    "Munich, DE"
+    "Munich, DE",
+    "Arlington, VA"
    ],
    "areas": [
-    "us",
-    "eu"
+    "eu",
+    "us"
    ],
    "work": "",
    "pay": null,
@@ -5932,7 +6082,7 @@
    "years": 3,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/machina-labs",
@@ -12220,21 +12370,21 @@
   },
   {
    "feed": "greenhouse/apptronik",
-   "id": "6280476004",
+   "id": "6280772004",
    "company": "Apptronik",
    "title": "Staff Robotics Engineer - Humanoid Controls",
    "cat": "controls",
    "level": "Staff and principal",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6280476004?gh_jid=6280476004",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6280772004?gh_jid=6280772004",
    "posted": "2026-12-04",
    "places": [
-    "Sunnyvale, CA",
-    "Austin, TX"
+    "Austin, TX",
+    "Sunnyvale, CA"
    ],
    "areas": [
-    "bay",
+    "tx",
     "us",
-    "tx"
+    "bay"
    ],
    "work": "",
    "pay": {
@@ -12254,7 +12404,7 @@
    "years": 8,
    "phd": true,
    "openings": 2,
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "greenhouse/apptronik",
@@ -15681,12 +15831,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8148347",
+   "id": "8373704",
    "company": "Waymo",
    "title": "Corporate FP&A Manager",
    "cat": "business",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8148347",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8373704",
    "posted": "2026-11-30",
    "places": [
     "Mountain View, CA"
@@ -15704,10 +15854,10 @@
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": 15,
+   "years": 10,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "greenhouse/waymo",
@@ -21237,21 +21387,21 @@
   },
   {
    "feed": "greenhouse/apptronik",
-   "id": "6264796004",
+   "id": "6264814004",
    "company": "Apptronik",
    "title": "Staff Technical Program Manager, Physical AI",
    "cat": "product",
    "level": "Staff and principal",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
    "posted": "2026-11-17",
    "places": [
-    "Sunnyvale, CA",
-    "Austin, TX"
+    "Austin, TX",
+    "Sunnyvale, CA"
    ],
    "areas": [
-    "bay",
+    "tx",
     "us",
-    "tx"
+    "bay"
    ],
    "work": "",
    "pay": {
@@ -21270,7 +21420,7 @@
    "years": 10,
    "phd": true,
    "openings": 2,
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "greenhouse/apptronik",
@@ -21332,46 +21482,6 @@
    "phd": true,
    "openings": 1,
    "firstSeen": "2026-11-17"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "7456936",
-   "company": "Waymo",
-   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-   "cat": "learning",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7456936",
-   "posted": "2026-11-17",
-   "places": [
-    "Mountain View, CA",
-    "San Francisco, CA",
-    "Pittsburgh, PA"
-   ],
-   "areas": [
-    "bay",
-    "pgh",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 213000,
-    "hi": 263000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "pytorch",
-    "jax",
-    "rl",
-    "planning"
-   ],
-   "years": 5,
-   "phd": false,
-   "openings": 2,
-   "firstSeen": "2026-12-23"
   },
   {
    "feed": "ashby/dyna-robotics",
@@ -21521,6 +21631,47 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-17"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8380137",
+   "company": "Waymo",
+   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
+   "cat": "learning",
+   "level": "Senior and lead",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
+   "posted": "2026-11-17",
+   "places": [
+    "Mountain View, CA",
+    "San Francisco, CA",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "bay",
+    "us",
+    "pgh"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 213000,
+    "hi": 263000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "cpp",
+    "python",
+    "pytorch",
+    "jax",
+    "rl",
+    "cv",
+    "planning"
+   ],
+   "years": 5,
+   "phd": true,
+   "openings": 2,
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "greenhouse/waymo",
@@ -23450,40 +23601,6 @@
    "years": null,
    "phd": false,
    "openings": 1,
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "feed": "lever/anybotics",
-   "id": "33498bd9-d81b-415c-bad9-50c936269faf",
-   "company": "ANYbotics",
-   "title": "(Senior) Field Engineer, Industrial Robotics",
-   "cat": "field",
-   "level": "Senior and lead",
-   "url": "https://jobs.lever.co/anybotics/33498bd9-d81b-415c-bad9-50c936269faf",
-   "posted": "2026-11-12",
-   "places": [
-    "San Francisco, CA",
-    "Zurich"
-   ],
-   "areas": [
-    "bay",
-    "us",
-    "eu"
-   ],
-   "work": "Hybrid",
-   "pay": {
-    "lo": 110000,
-    "hi": 128000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "linux"
-   ],
-   "years": null,
-   "phd": false,
-   "openings": 2,
    "firstSeen": "2026-11-12"
   },
   {
@@ -30202,22 +30319,22 @@
   },
   {
    "feed": "greenhouse/formic",
-   "id": "4726219006",
+   "id": "4726216006",
    "company": "Formic",
    "title": "Automation Sales Manager",
    "cat": "business",
    "level": "",
-   "url": "https://job-boards.greenhouse.io/formic/jobs/4726219006",
+   "url": "https://job-boards.greenhouse.io/formic/jobs/4726216006",
    "posted": "2026-10-30",
    "places": [
-    "Ohio",
-    "Indiana",
     "Michigan",
-    "Kentucky"
+    "Kentucky",
+    "Indiana",
+    "Ohio"
    ],
    "areas": [
-    "us",
-    "mi"
+    "mi",
+    "us"
    ],
    "work": "",
    "pay": {
@@ -30231,7 +30348,7 @@
    "years": null,
    "phd": false,
    "openings": 4,
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/1x",
@@ -33377,12 +33494,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8247216",
+   "id": "8247352",
    "company": "Waymo",
    "title": "People Strategy Manager",
    "cat": "business",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247352",
    "posted": "2026-10-26",
    "places": [
     "Mountain View, CA",
@@ -33394,17 +33511,17 @@
    ],
    "work": "",
    "pay": {
-    "lo": 190000,
-    "hi": 234000,
+    "lo": 159000,
+    "hi": 196000,
     "cur": "$"
    },
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": 12,
+   "years": 8,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/1x",
@@ -37787,22 +37904,22 @@
   },
   {
    "feed": "greenhouse/motional",
-   "id": "8034478003",
+   "id": "8033974003",
    "company": "Motional",
    "title": "Senior Onboard Vehicle Network Engineer",
    "cat": "software",
    "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8034478003#/8034478003",
+   "url": "https://motional.com/open-positions/?gh_jid=8033974003#/8033974003",
    "posted": "2026-10-15",
    "places": [
-    "Pittsburgh, PA",
     "Boston, MA",
+    "Pittsburgh, PA",
     "Las Vegas, Nevada"
    ],
    "areas": [
-    "pgh",
+    "boston",
     "us",
-    "boston"
+    "pgh"
    ],
    "work": "",
    "pay": {
@@ -37821,7 +37938,7 @@
    "years": null,
    "phd": false,
    "openings": 3,
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "greenhouse/flyzipline",
@@ -46346,21 +46463,21 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8044544",
+   "id": "8231377",
    "company": "Waymo",
    "title": "Network Operations Manager",
    "cat": "software",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8044544",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8231377",
    "posted": "2026-09-24",
    "places": [
-    "Mountain View CA",
-    "Austin, TX"
+    "Austin, TX",
+    "Mountain View CA"
    ],
    "areas": [
-    "bay",
+    "tx",
     "us",
-    "tx"
+    "bay"
    ],
    "work": "",
    "pay": {
@@ -46373,10 +46490,10 @@
    "skills": [
     "python"
    ],
-   "years": 7,
+   "years": 3,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "feed": "ashby/physicalintelligence",
@@ -50307,7 +50424,7 @@
    "feed": "ashby/brinc",
    "id": "9a1d2648-a10b-4d9d-a8be-027ad5f65550",
    "company": "BRINC",
-   "title": "Senior Mechanical Engineer",
+   "title": "Senior Mechanical Engineer, Hardware",
    "cat": "mechanical",
    "level": "Senior and lead",
    "url": "https://jobs.ashbyhq.com/brinc/9a1d2648-a10b-4d9d-a8be-027ad5f65550",
@@ -52481,35 +52598,6 @@
    "read": true,
    "skills": [],
    "years": 10,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-26"
-  },
-  {
-   "feed": "ashby/brinc",
-   "id": "fce92aaf-1893-4935-8ed5-1de4cab6430d",
-   "company": "BRINC",
-   "title": "Account Executive, Fire/EMS",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/brinc/fce92aaf-1893-4935-8ed5-1de4cab6430d",
-   "posted": "2026-08-26",
-   "places": [
-    "USA"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 80000,
-    "hi": 160000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-08-26"
@@ -67290,35 +67378,6 @@
    "read": true,
    "skills": [],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-05-26"
-  },
-  {
-   "feed": "ashby/brinc",
-   "id": "51cdc028-27ee-4c07-b3f0-1c8e46a94a06",
-   "company": "BRINC",
-   "title": "Account Executive, DFR",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/brinc/51cdc028-27ee-4c07-b3f0-1c8e46a94a06",
-   "posted": "2026-05-26",
-   "places": [
-    "USA"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 80000,
-    "hi": 165000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-05-26"
