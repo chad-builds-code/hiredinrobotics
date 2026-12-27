@@ -1,6 +1,32 @@
 {
- "checked": "2026-12-26T10:41:59.617Z",
+ "checked": "2026-12-27T10:44:02.541Z",
  "jobs": [
+  {
+   "feed": "ashby/dyna-robotics",
+   "id": "82eaa835-7562-4abb-854c-58d584b14e5e",
+   "company": "Dyna Robotics",
+   "title": "People Ops Specialist",
+   "cat": "business",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e",
+   "posted": "2026-12-27",
+   "places": [
+    "Redwood City, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-27"
+  },
   {
    "feed": "ashby/brinc",
    "id": "c889bede-9d41-41c2-9f20-2d0c0bf0cac1",
@@ -3900,36 +3926,6 @@
    "read": true,
    "skills": [],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "feed": "lever/zoox",
-   "id": "af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef",
-   "company": "Zoox",
-   "title": "Manager, Ground Operations Training",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.lever.co/zoox/af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef",
-   "posted": "2026-12-18",
-   "places": [
-    "Foster City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "Hybrid",
-   "pay": {
-    "lo": 165000,
-    "hi": 200000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 8,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-18"
