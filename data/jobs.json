@@ -1,6 +1,36 @@
 {
- "checked": "2026-12-27T10:44:02.541Z",
+ "checked": "2026-12-28T11:00:39.020Z",
  "jobs": [
+  {
+   "feed": "ashby/1x",
+   "id": "0b25e97c-d3a8-40f2-b9e6-4ae9beb97194",
+   "company": "1X",
+   "title": "Director - Strategic Sourcing and Engineering",
+   "cat": "make",
+   "level": "Director and up",
+   "url": "https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194",
+   "posted": "2026-12-28",
+   "places": [
+    "San Carlos, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 107000,
+    "hi": 253000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 12,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-28"
+  },
   {
    "feed": "ashby/dyna-robotics",
    "id": "82eaa835-7562-4abb-854c-58d584b14e5e",
@@ -9898,33 +9928,6 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8407626",
-   "company": "Waymo",
-   "title": "Software Engineer",
-   "cat": "software",
-   "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8407626",
-   "posted": "2026-12-09",
-   "places": [
-    "PERM - N/A"
-   ],
-   "areas": [],
-   "work": "",
-   "pay": {
-    "lo": 205000,
-    "hi": 215000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 3,
-   "phd": false,
-   "openings": 5,
-   "firstSeen": "2026-12-26"
-  },
-  {
-   "feed": "greenhouse/waymo",
    "id": "8458879",
    "company": "Waymo",
    "title": "Staff Product Data Scientist, Expansion",
@@ -10016,6 +10019,33 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-09"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8472099",
+   "company": "Waymo",
+   "title": "Software Engineer",
+   "cat": "software",
+   "level": "",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8472099",
+   "posted": "2026-12-09",
+   "places": [
+    "PERM - N/A"
+   ],
+   "areas": [],
+   "work": "",
+   "pay": {
+    "lo": 295000,
+    "hi": 310000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 6,
+   "phd": false,
+   "openings": 5,
+   "firstSeen": "2026-12-28"
   },
   {
    "feed": "greenhouse/waymo",
@@ -21475,46 +21505,6 @@
    "firstSeen": "2026-11-17"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "7456936",
-   "company": "Waymo",
-   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-   "cat": "learning",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7456936",
-   "posted": "2026-11-17",
-   "places": [
-    "Mountain View, CA",
-    "San Francisco, CA",
-    "Pittsburgh, PA"
-   ],
-   "areas": [
-    "bay",
-    "pgh",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 213000,
-    "hi": 263000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "pytorch",
-    "jax",
-    "rl",
-    "planning"
-   ],
-   "years": 5,
-   "phd": false,
-   "openings": 2,
-   "firstSeen": "2026-12-26"
-  },
-  {
    "feed": "ashby/dyna-robotics",
    "id": "7c33b1a8-f4cc-4150-9caa-049d7ca87987",
    "company": "Dyna Robotics",
@@ -21662,6 +21652,47 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-17"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8380137",
+   "company": "Waymo",
+   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
+   "cat": "learning",
+   "level": "Senior and lead",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
+   "posted": "2026-11-17",
+   "places": [
+    "Mountain View, CA",
+    "San Francisco, CA",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "bay",
+    "us",
+    "pgh"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 213000,
+    "hi": 263000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "cpp",
+    "python",
+    "pytorch",
+    "jax",
+    "rl",
+    "cv",
+    "planning"
+   ],
+   "years": 5,
+   "phd": true,
+   "openings": 2,
+   "firstSeen": "2026-12-28"
   },
   {
    "feed": "greenhouse/waymo",
@@ -33484,12 +33515,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8247352",
+   "id": "8247216",
    "company": "Waymo",
    "title": "People Strategy Manager",
    "cat": "business",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247352",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
    "posted": "2026-10-26",
    "places": [
     "Mountain View, CA",
@@ -33501,17 +33532,17 @@
    ],
    "work": "",
    "pay": {
-    "lo": 159000,
-    "hi": 196000,
+    "lo": 190000,
+    "hi": 234000,
     "cur": "$"
    },
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": 8,
+   "years": 12,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-25"
+   "firstSeen": "2026-12-28"
   },
   {
    "feed": "ashby/1x",
@@ -35992,35 +36023,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-23"
-  },
-  {
-   "feed": "greenhouse/flyzipline",
-   "id": "8038126003",
-   "company": "Zipline",
-   "title": "Head of Commercial, Atlanta",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://www.zipline.com/open-roles/8038126003?gh_jid=8038126003",
-   "posted": "2026-10-20",
-   "places": [
-    "Atlanta, Georgia"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 167200,
-    "hi": 250400,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-20"
   },
   {
    "feed": "greenhouse/flyzipline",
@@ -45654,6 +45656,30 @@
   },
   {
    "feed": "greenhouse/flyzipline",
+   "id": "8006687003",
+   "company": "Zipline",
+   "title": "Electrical Deployments Lead",
+   "cat": "field",
+   "level": "Senior and lead",
+   "url": "https://www.zipline.com/open-roles/8006687003?gh_jid=8006687003",
+   "posted": "2026-09-28",
+   "places": [
+    "Lagos, Nigeria",
+    "Abidjan, Côte d’Ivoire"
+   ],
+   "areas": [],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 8,
+   "phd": false,
+   "openings": 2,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "feed": "greenhouse/flyzipline",
    "id": "8007239003",
    "company": "Zipline",
    "title": "Field Operations Supervisor, Houston",
@@ -45680,30 +45706,6 @@
    "years": 3,
    "phd": false,
    "openings": 1,
-   "firstSeen": "2026-09-28"
-  },
-  {
-   "feed": "greenhouse/flyzipline",
-   "id": "8007305003",
-   "company": "Zipline",
-   "title": "Electrical Deployments Lead",
-   "cat": "field",
-   "level": "Senior and lead",
-   "url": "https://www.zipline.com/open-roles/8007305003?gh_jid=8007305003",
-   "posted": "2026-09-28",
-   "places": [
-    "Abidjan, Côte d’Ivoire",
-    "Lagos, Nigeria"
-   ],
-   "areas": [],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 8,
-   "phd": false,
-   "openings": 2,
    "firstSeen": "2026-09-28"
   },
   {
@@ -47162,35 +47164,6 @@
     "safety"
    ],
    "years": 2,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-09-22"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "8205611",
-   "company": "Waymo",
-   "title": "Proving Ground Technician Manager",
-   "cat": "business",
-   "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8205611",
-   "posted": "2026-09-22",
-   "places": [
-    "Tempe, AZ"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 130000,
-    "hi": 137000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-09-22"
