@@ -1,6 +1,35 @@
 {
- "checked": "2026-12-28T11:00:39.020Z",
+ "checked": "2026-12-29T10:57:59.142Z",
  "jobs": [
+  {
+   "feed": "ashby/brinc",
+   "id": "51cdc028-27ee-4c07-b3f0-1c8e46a94a06",
+   "company": "BRINC",
+   "title": "Account Executive, DFR",
+   "cat": "business",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/brinc/51cdc028-27ee-4c07-b3f0-1c8e46a94a06",
+   "posted": "2026-12-29",
+   "places": [
+    "USA"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "Remote",
+   "pay": {
+    "lo": 80000,
+    "hi": 165000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
   {
    "feed": "ashby/1x",
    "id": "0b25e97c-d3a8-40f2-b9e6-4ae9beb97194",
@@ -19,8 +48,8 @@
    ],
    "work": "",
    "pay": {
-    "lo": 107000,
-    "hi": 253000,
+    "lo": 242000,
+    "hi": 316000,
     "cur": "$"
    },
    "usPerson": false,
@@ -30,6 +59,245 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-28"
+  },
+  {
+   "feed": "ashby/1x",
+   "id": "1e49add1-3897-4fac-96c1-0bfaf5e6d10f",
+   "company": "1X",
+   "title": "Senior Manager- Supply Chain Planning and Operations",
+   "cat": "make",
+   "level": "Senior and lead",
+   "url": "https://jobs.ashbyhq.com/1x/1e49add1-3897-4fac-96c1-0bfaf5e6d10f",
+   "posted": "2026-12-28",
+   "places": [
+    "San Carlos, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 200000,
+    "hi": 264000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "python"
+   ],
+   "years": 8,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/figureai",
+   "id": "4738922006",
+   "company": "Figure",
+   "title": "Fleet Planning and Operations Manager",
+   "cat": "autonomy",
+   "level": "",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4738922006",
+   "posted": "2026-12-28",
+   "places": [
+    "San Jose, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 4,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "lever/brightmachines",
+   "id": "69403096-4047-42f5-83e4-ea6dc64fd3c1",
+   "company": "Bright Machines",
+   "title": "Talent Acquisition Partner - Manufacturing",
+   "cat": "business",
+   "level": "",
+   "url": "https://jobs.lever.co/brightmachines/69403096-4047-42f5-83e4-ea6dc64fd3c1",
+   "posted": "2026-12-28",
+   "places": [
+    "Florence, Kentucky"
+   ],
+   "areas": [],
+   "work": "Hybrid",
+   "pay": {
+    "lo": 80000,
+    "hi": 115000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 4,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8301900",
+   "company": "Waymo",
+   "title": "Staff ML Accelerator Architect",
+   "cat": "learning",
+   "level": "Staff and principal",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8301900",
+   "posted": "2026-12-28",
+   "places": [
+    "Mountain View, CA",
+    "New York, NY"
+   ],
+   "areas": [
+    "bay",
+    "nyc",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 251000,
+    "hi": 310000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 10,
+   "phd": false,
+   "openings": 2,
+   "firstSeen": "2026-10-19"
+  },
+  {
+   "feed": "ashby/1x",
+   "id": "84b2334e-7e8d-49bd-8816-df202a575460",
+   "company": "1X",
+   "title": "Cell and Battery Test Engineer",
+   "cat": "electrical",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/1x/84b2334e-7e8d-49bd-8816-df202a575460",
+   "posted": "2026-12-28",
+   "places": [
+    "San Carlos, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 150000,
+    "hi": 200000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "python"
+   ],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8517664",
+   "company": "Waymo",
+   "title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
+   "cat": "mechanical",
+   "level": "Senior and lead",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8517664",
+   "posted": "2026-12-28",
+   "places": [
+    "Mountain View, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 230000,
+    "hi": 284000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "fea"
+   ],
+   "years": 12,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8518007",
+   "company": "Waymo",
+   "title": "Staff Systems Engineer, Vehicle Security",
+   "cat": "systems",
+   "level": "Staff and principal",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8518007",
+   "posted": "2026-12-28",
+   "places": [
+    "Mountain View, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 230000,
+    "hi": 284000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "can"
+   ],
+   "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/wing",
+   "id": "8991977002",
+   "company": "Wing",
+   "title": "Senior Technical Program Manager, Product Dev",
+   "cat": "product",
+   "level": "Senior and lead",
+   "url": "https://wing.com/careers/8991977002?gh_jid=8991977002",
+   "posted": "2026-12-28",
+   "places": [
+    "Palo Alto, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
   },
   {
    "feed": "ashby/dyna-robotics",
@@ -529,6 +797,38 @@
    "firstSeen": "2026-12-24"
   },
   {
+   "feed": "greenhouse/nimblerobotics",
+   "id": "4567983009",
+   "company": "Nimble",
+   "title": "Robotics Lab Manager",
+   "cat": "business",
+   "level": "",
+   "url": "https://nimble.ai/careers?gh_jid=4567983009",
+   "posted": "2026-12-23",
+   "places": [
+    "San Francisco, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 100000,
+    "hi": 150000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "linux"
+   ],
+   "years": 4,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
    "feed": "ashby/standardbots",
    "id": "4aed48bd-f26f-44f2-ae9c-e8ae843d59ca",
    "company": "Standard Bots",
@@ -665,13 +965,12 @@
    "url": "https://jobs.ashbyhq.com/skydio/6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84",
    "posted": "2026-12-23",
    "places": [
-    "San Mateo, CA"
+    "US Remote"
    ],
    "areas": [
-    "bay",
     "us"
    ],
-   "work": "Hybrid",
+   "work": "Remote",
    "pay": {
     "lo": 112000,
     "hi": 155000,
@@ -715,82 +1014,18 @@
   },
   {
    "feed": "greenhouse/motional",
-   "id": "8242596003",
-   "company": "Motional",
-   "title": "Principal Product Manager, Operations Tooling (On-Mission)",
-   "cat": "product",
-   "level": "Staff and principal",
-   "url": "https://motional.com/open-positions/?gh_jid=8242596003#/8242596003",
-   "posted": "2026-12-23",
-   "places": [
-    "Pittsburgh, PA",
-    "Las Vegas, Nevada"
-   ],
-   "areas": [
-    "pgh",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 176000,
-    "hi": 242000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 6,
-   "phd": false,
-   "openings": 2,
-   "firstSeen": "2026-12-24"
-  },
-  {
-   "feed": "greenhouse/motional",
-   "id": "8242615003",
-   "company": "Motional",
-   "title": "Senior Commercial Partnerships Manager, Fleet Partnerships",
-   "cat": "business",
-   "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8242615003#/8242615003",
-   "posted": "2026-12-23",
-   "places": [
-    "Las Vegas, Nevada",
-    "Boston, MA",
-    "Pittsburgh, PA"
-   ],
-   "areas": [
-    "us",
-    "boston",
-    "pgh"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 140000,
-    "hi": 187250,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 8,
-   "phd": false,
-   "openings": 3,
-   "firstSeen": "2026-12-26"
-  },
-  {
-   "feed": "greenhouse/motional",
-   "id": "8242620003",
+   "id": "8236986003",
    "company": "Motional",
    "title": "Head of Technical Program Management",
    "cat": "product",
    "level": "Director and up",
-   "url": "https://motional.com/open-positions/?gh_jid=8242620003#/8242620003",
+   "url": "https://motional.com/open-positions/?gh_jid=8236986003#/8236986003",
    "posted": "2026-12-23",
    "places": [
-    "Remote U.S.",
     "Boston, MA",
     "Las Vegas, Nevada",
-    "Pittsburgh, PA"
+    "Pittsburgh, PA",
+    "Remote U.S."
    ],
    "areas": [
     "boston",
@@ -809,7 +1044,71 @@
    "years": 15,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/motional",
+   "id": "8241996003",
+   "company": "Motional",
+   "title": "Principal Product Manager, Operations Tooling (On-Mission)",
+   "cat": "product",
+   "level": "Staff and principal",
+   "url": "https://motional.com/open-positions/?gh_jid=8241996003#/8241996003",
+   "posted": "2026-12-23",
+   "places": [
+    "Las Vegas, Nevada",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "us",
+    "pgh"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 176000,
+    "hi": 242000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 6,
+   "phd": false,
+   "openings": 2,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/motional",
+   "id": "8242615003",
+   "company": "Motional",
+   "title": "Senior Commercial Partnerships Manager, Fleet Partnerships",
+   "cat": "business",
+   "level": "Senior and lead",
+   "url": "https://motional.com/open-positions/?gh_jid=8242615003#/8242615003",
+   "posted": "2026-12-23",
+   "places": [
+    "Las Vegas, Nevada",
+    "Pittsburgh, PA",
+    "Boston, MA"
+   ],
+   "areas": [
+    "us",
+    "pgh",
+    "boston"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 140000,
+    "hi": 187250,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 8,
+   "phd": false,
+   "openings": 3,
+   "firstSeen": "2026-12-26"
   },
   {
    "feed": "ashby/humanoid",
@@ -1782,7 +2081,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 80000,
+    "hi": 115000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -4722,7 +5025,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 160000,
+    "hi": 190000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -4732,37 +5039,6 @@
    ],
    "years": 5,
    "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "feed": "greenhouse/wing",
-   "id": "8961223002",
-   "company": "Wing",
-   "title": "Staff Machine Learning Engineer, Autonomous Systems",
-   "cat": "learning",
-   "level": "Staff and principal",
-   "url": "https://wing.com/careers/8961223002?gh_jid=8961223002",
-   "posted": "2026-12-17",
-   "places": [
-    "Palo Alto, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "pytorch",
-    "jax"
-   ],
-   "years": 12,
-   "phd": true,
    "openings": 1,
    "firstSeen": "2026-12-17"
   },
@@ -4988,7 +5264,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 160000,
+    "hi": 200000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -5365,7 +5645,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 105000,
+    "hi": 130000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -5642,7 +5926,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 105000,
+    "hi": 130000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [],
@@ -5726,7 +6014,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 120000,
+    "hi": 155000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -5810,7 +6102,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 150000,
+    "hi": 210000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -6127,7 +6423,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 100000,
+    "hi": 130000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -6218,7 +6518,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 200000,
+    "hi": 250000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [],
@@ -6244,7 +6548,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 115000,
+    "hi": 140000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -6393,7 +6701,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 250000,
+    "hi": 300000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [],
@@ -6452,7 +6764,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 185000,
+    "hi": 210000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -6482,7 +6798,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 135000,
+    "hi": 165000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -6512,7 +6832,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 110000,
+    "hi": 140000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [],
@@ -7022,38 +7346,6 @@
    "firstSeen": "2026-12-14"
   },
   {
-   "feed": "ashby/sunday",
-   "id": "2fe17ac9-2fa6-4675-9961-c79d3205953f",
-   "company": "Sunday",
-   "title": "Electrical Engineer",
-   "cat": "electrical",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/sunday/2fe17ac9-2fa6-4675-9961-c79d3205953f",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 150000,
-    "hi": 300000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "altium"
-   ],
-   "years": 2,
-   "phd": false,
-   "openings": 2,
-   "firstSeen": "2026-12-14"
-  },
-  {
    "feed": "ashby/1x",
    "id": "3398e992-b02a-4d39-aabe-f4ac2bb6591d",
    "company": "1X",
@@ -7232,38 +7524,6 @@
     "python"
    ],
    "years": 4,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "feed": "ashby/sunday",
-   "id": "49f3270c-42a7-4ee9-b281-ec4f87fd752c",
-   "company": "Sunday",
-   "title": "Full Stack Robotics Software Engineer",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/sunday/49f3270c-42a7-4ee9-b281-ec4f87fd752c",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 170000,
-    "hi": 320000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "python"
-   ],
-   "years": 2,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-14"
@@ -7639,39 +7899,6 @@
    "firstSeen": "2026-12-14"
   },
   {
-   "feed": "ashby/sunday",
-   "id": "8b0b00a8-f453-44d8-82a7-9ffac2cd220a",
-   "company": "Sunday",
-   "title": "Senior Mechanical Engineer",
-   "cat": "mechanical",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/sunday/8b0b00a8-f453-44d8-82a7-9ffac2cd220a",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 200000,
-    "hi": 300000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "solidworks",
-    "dfm"
-   ],
-   "years": 2,
-   "phd": true,
-   "openings": 2,
-   "firstSeen": "2026-12-14"
-  },
-  {
    "feed": "ashby/cobot",
    "id": "963ae47d-cb96-473d-b6f3-600e874ef3e0",
    "company": "Cobot",
@@ -7766,71 +7993,6 @@
    "firstSeen": "2026-12-14"
   },
   {
-   "feed": "ashby/sunday",
-   "id": "aab577a2-6f08-42f5-9b5d-b72dcbc3362f",
-   "company": "Sunday",
-   "title": "Software Engineer, Systems",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/sunday/aab577a2-6f08-42f5-9b5d-b72dcbc3362f",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 160000,
-    "hi": 360000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "rust",
-    "linux"
-   ],
-   "years": 2,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "feed": "ashby/sunday",
-   "id": "bcfa4fd3-e934-4d52-bc7e-0d39bcc3f5d4",
-   "company": "Sunday",
-   "title": "Evaluations Operations Lead",
-   "cat": "business",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/sunday/bcfa4fd3-e934-4d52-bc7e-0d39bcc3f5d4",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 150000,
-    "hi": 320000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 2,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-14"
-  },
-  {
    "feed": "ashby/skydio",
    "id": "c87e65cb-144a-4a12-b911-352c772fba5f",
    "company": "Skydio",
@@ -7856,36 +8018,6 @@
    "read": true,
    "skills": [],
    "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-14"
-  },
-  {
-   "feed": "ashby/sunday",
-   "id": "cb6cf637-6934-494c-a0f3-592a447a94cd",
-   "company": "Sunday",
-   "title": "Principal Electrical Engineer",
-   "cat": "electrical",
-   "level": "Staff and principal",
-   "url": "https://jobs.ashbyhq.com/sunday/cb6cf637-6934-494c-a0f3-592a447a94cd",
-   "posted": "2026-12-14",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 205000,
-    "hi": 405000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 2,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-14"
@@ -8337,7 +8469,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 120000,
+    "hi": 160000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -9165,6 +9301,35 @@
   },
   {
    "feed": "greenhouse/pathrobotics",
+   "id": "8945240002",
+   "company": "Path Robotics",
+   "title": "Mechanical Engineer",
+   "cat": "mechanical",
+   "level": "",
+   "url": "https://boards.greenhouse.io/pathrobotics/jobs/8945240002?gh_jid=8945240002",
+   "posted": "2026-12-10",
+   "places": [
+    "Columbus, OH"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "solidworks",
+    "gdt",
+    "fea"
+   ],
+   "years": 2,
+   "phd": false,
+   "openings": 2,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "feed": "greenhouse/pathrobotics",
    "id": "8956354002",
    "company": "Path Robotics",
    "title": "Head of Production - HYPR",
@@ -9214,35 +9379,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-10"
-  },
-  {
-   "feed": "greenhouse/pathrobotics",
-   "id": "8981161002",
-   "company": "Path Robotics",
-   "title": "Mechanical Engineer",
-   "cat": "mechanical",
-   "level": "",
-   "url": "https://boards.greenhouse.io/pathrobotics/jobs/8981161002?gh_jid=8981161002",
-   "posted": "2026-12-10",
-   "places": [
-    "Columbus, OH"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "solidworks",
-    "gdt",
-    "fea"
-   ],
-   "years": 2,
-   "phd": false,
-   "openings": 2,
-   "firstSeen": "2026-12-23"
   },
   {
    "feed": "greenhouse/maymobility",
@@ -12644,6 +12780,39 @@
   },
   {
    "feed": "ashby/sunday",
+   "id": "8b0b00a8-f453-44d8-82a7-9ffac2cd220a",
+   "company": "Sunday",
+   "title": "Senior Mechanical Engineer",
+   "cat": "mechanical",
+   "level": "Senior and lead",
+   "url": "https://jobs.ashbyhq.com/sunday/8b0b00a8-f453-44d8-82a7-9ffac2cd220a",
+   "posted": "2026-12-04",
+   "places": [
+    "Redwood City, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 200000,
+    "hi": 300000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "solidworks",
+    "dfm"
+   ],
+   "years": 2,
+   "phd": true,
+   "openings": 1,
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "feed": "ashby/sunday",
    "id": "b52bbab3-89f7-41b0-8bc3-8fde27cbdd96",
    "company": "Sunday",
    "title": "Manufacturing Engineer",
@@ -13442,7 +13611,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 120000,
+    "hi": 135000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -15852,12 +16025,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8148347",
+   "id": "8373704",
    "company": "Waymo",
    "title": "Corporate FP&A Manager",
    "cat": "business",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8148347",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8373704",
    "posted": "2026-11-30",
    "places": [
     "Mountain View, CA"
@@ -15875,10 +16048,10 @@
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": 15,
+   "years": 10,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-26"
+   "firstSeen": "2026-12-29"
   },
   {
    "feed": "greenhouse/waymo",
@@ -19270,32 +19443,6 @@
    "firstSeen": "2026-11-20"
   },
   {
-   "feed": "ashby/dyna-robotics",
-   "id": "477872e8-44ba-430f-8efc-ad239e7acd69",
-   "company": "Dyna Robotics",
-   "title": "Logistics & Inventory Specialist",
-   "cat": "make",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/dyna-robotics/477872e8-44ba-430f-8efc-ad239e7acd69",
-   "posted": "2026-11-20",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-20"
-  },
-  {
    "feed": "ashby/cocodelivery",
    "id": "4b9db225-b7ee-4bd2-9fe8-fc5fa9e337b6",
    "company": "Coco",
@@ -21505,6 +21652,46 @@
    "firstSeen": "2026-11-17"
   },
   {
+   "feed": "greenhouse/waymo",
+   "id": "7456936",
+   "company": "Waymo",
+   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
+   "cat": "learning",
+   "level": "Senior and lead",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=7456936",
+   "posted": "2026-11-17",
+   "places": [
+    "Mountain View, CA",
+    "San Francisco, CA",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "bay",
+    "pgh",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 213000,
+    "hi": 263000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "cpp",
+    "python",
+    "pytorch",
+    "jax",
+    "rl",
+    "planning"
+   ],
+   "years": 5,
+   "phd": false,
+   "openings": 2,
+   "firstSeen": "2026-12-29"
+  },
+  {
    "feed": "ashby/dyna-robotics",
    "id": "7c33b1a8-f4cc-4150-9caa-049d7ca87987",
    "company": "Dyna Robotics",
@@ -21652,47 +21839,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-17"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "8380137",
-   "company": "Waymo",
-   "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-   "cat": "learning",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
-   "posted": "2026-11-17",
-   "places": [
-    "Mountain View, CA",
-    "San Francisco, CA",
-    "Pittsburgh, PA"
-   ],
-   "areas": [
-    "bay",
-    "us",
-    "pgh"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 213000,
-    "hi": 263000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "pytorch",
-    "jax",
-    "rl",
-    "cv",
-    "planning"
-   ],
-   "years": 5,
-   "phd": true,
-   "openings": 2,
-   "firstSeen": "2026-12-28"
   },
   {
    "feed": "greenhouse/waymo",
@@ -23519,7 +23665,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 210000,
+    "hi": 250000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [],
@@ -23839,6 +23989,43 @@
    "firstSeen": "2026-11-12"
   },
   {
+   "feed": "greenhouse/motional",
+   "id": "7782262003",
+   "company": "Motional",
+   "title": "Senior Engineer",
+   "cat": "mechanical",
+   "level": "Senior and lead",
+   "url": "https://motional.com/open-positions/?gh_jid=7782262003#/7782262003",
+   "posted": "2026-11-12",
+   "places": [
+    "Boston, MA",
+    "Remote U.S.",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "boston",
+    "us",
+    "pgh"
+   ],
+   "work": "Remote",
+   "pay": {
+    "lo": 190000,
+    "hi": 244800,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "cpp",
+    "slam",
+    "planning"
+   ],
+   "years": null,
+   "phd": false,
+   "openings": 4,
+   "firstSeen": "2026-12-29"
+  },
+  {
    "feed": "ashby/havocai",
    "id": "7c190665-5202-4105-8488-f2cf4b89cb30",
    "company": "HavocAI",
@@ -23869,42 +24056,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-12"
-  },
-  {
-   "feed": "greenhouse/motional",
-   "id": "8083191003",
-   "company": "Motional",
-   "title": "Senior Engineer",
-   "cat": "mechanical",
-   "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8083191003#/8083191003",
-   "posted": "2026-11-12",
-   "places": [
-    "Pittsburgh, PA",
-    "Remote U.S.",
-    "Boston, MA"
-   ],
-   "areas": [
-    "pgh",
-    "us",
-    "boston"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 168121,
-    "hi": 214200,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python"
-   ],
-   "years": null,
-   "phd": false,
-   "openings": 4,
-   "firstSeen": "2026-12-24"
   },
   {
    "feed": "greenhouse/motional",
@@ -24885,29 +25036,6 @@
    "read": true,
    "skills": [],
    "years": 7,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-10"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "8231680",
-   "company": "Waymo",
-   "title": "Singapore Market Operations Lead",
-   "cat": "business",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8231680",
-   "posted": "2026-11-10",
-   "places": [
-    "Singapore"
-   ],
-   "areas": [],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 10,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-10"
@@ -29307,35 +29435,6 @@
    "firstSeen": "2026-11-03"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "8327904",
-   "company": "Waymo",
-   "title": "Market Operations Lead- Spain",
-   "cat": "business",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8327904",
-   "posted": "2026-11-03",
-   "places": [
-    "Madrid, Spain"
-   ],
-   "areas": [
-    "eu"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 140000,
-    "hi": 150000,
-    "cur": "€"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 15,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-03"
-  },
-  {
    "feed": "ashby/brinc",
    "id": "84fceafa-3528-48ff-81f0-0d9bb7e9d632",
    "company": "BRINC",
@@ -30934,31 +31033,6 @@
     "dfm"
    ],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-30"
-  },
-  {
-   "feed": "greenhouse/pathrobotics",
-   "id": "8925886002",
-   "company": "Path Robotics",
-   "title": "Manager, Robotic Operations Support",
-   "cat": "business",
-   "level": "",
-   "url": "https://boards.greenhouse.io/pathrobotics/jobs/8925886002?gh_jid=8925886002",
-   "posted": "2026-10-30",
-   "places": [
-    "Columbus, OH"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-30"
@@ -32976,35 +33050,6 @@
    "read": true,
    "skills": [],
    "years": 6,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-27"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "8281686",
-   "company": "Waymo",
-   "title": "Senior Ride-Hail Supply Program Manager - UK",
-   "cat": "make",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8281686",
-   "posted": "2026-10-27",
-   "places": [
-    "London, England, UK"
-   ],
-   "areas": [
-    "uk"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 92000,
-    "hi": 96500,
-    "cur": "£"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 10,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-27"
@@ -36678,38 +36723,6 @@
    "firstSeen": "2026-10-19"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "8301900",
-   "company": "Waymo",
-   "title": "Staff ML Accelerator Architect",
-   "cat": "learning",
-   "level": "Staff and principal",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8301900",
-   "posted": "2026-10-19",
-   "places": [
-    "Mountain View, CA",
-    "New York, NY"
-   ],
-   "areas": [
-    "bay",
-    "nyc",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 251000,
-    "hi": 310000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 10,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-19"
-  },
-  {
    "feed": "greenhouse/wing",
    "id": "8895382002",
    "company": "Wing",
@@ -37615,7 +37628,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 165000,
+    "hi": 190000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -41367,6 +41384,32 @@
    "firstSeen": "2026-10-07"
   },
   {
+   "feed": "greenhouse/flyzipline",
+   "id": "8016242003",
+   "company": "Zipline",
+   "title": "Sr. AV Engineer",
+   "cat": "mechanical",
+   "level": "Senior and lead",
+   "url": "https://www.zipline.com/open-roles/8016242003?gh_jid=8016242003",
+   "posted": "2026-10-07",
+   "places": [
+    "South San Francisco, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
    "feed": "lever/zoox",
    "id": "80d07c0a-731c-45df-bb69-4ee5e18ea1b0",
    "company": "Zoox",
@@ -43061,36 +43104,6 @@
    "firstSeen": "2026-10-05"
   },
   {
-   "feed": "ashby/1x",
-   "id": "cb73fb94-2975-4685-a350-ed41d6ca21c4",
-   "company": "1X",
-   "title": "Senior Manager Quality Engineering",
-   "cat": "systems",
-   "level": "Manager",
-   "url": "https://jobs.ashbyhq.com/1x/cb73fb94-2975-4685-a350-ed41d6ca21c4",
-   "posted": "2026-10-05",
-   "places": [
-    "Hayward, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 198000,
-    "hi": 242000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-05"
-  },
-  {
    "feed": "ashby/wayve",
    "id": "ea8f7dda-902c-4fea-8c83-a2322d3a0417",
    "company": "Wayve",
@@ -44029,35 +44042,6 @@
    "skills": [],
    "years": 10,
    "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-10-02"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "8244827",
-   "company": "Waymo",
-   "title": "Operations Controller",
-   "cat": "business",
-   "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8244827",
-   "posted": "2026-10-02",
-   "places": [
-    "Tempe, AZ"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 226000,
-    "hi": 278000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 12,
-   "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-02"
   },
@@ -45656,16 +45640,16 @@
   },
   {
    "feed": "greenhouse/flyzipline",
-   "id": "8006687003",
+   "id": "8007305003",
    "company": "Zipline",
    "title": "Electrical Deployments Lead",
    "cat": "field",
    "level": "Senior and lead",
-   "url": "https://www.zipline.com/open-roles/8006687003?gh_jid=8006687003",
+   "url": "https://www.zipline.com/open-roles/8007305003?gh_jid=8007305003",
    "posted": "2026-09-28",
    "places": [
-    "Lagos, Nigeria",
-    "Abidjan, Côte d’Ivoire"
+    "Abidjan, Côte d’Ivoire",
+    "Lagos, Nigeria"
    ],
    "areas": [],
    "work": "",
@@ -45676,37 +45660,7 @@
    "years": 8,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-28"
-  },
-  {
-   "feed": "greenhouse/flyzipline",
-   "id": "8007239003",
-   "company": "Zipline",
-   "title": "Field Operations Supervisor, Houston",
-   "cat": "field",
-   "level": "",
-   "url": "https://www.zipline.com/open-roles/8007239003?gh_jid=8007239003",
-   "posted": "2026-09-28",
-   "places": [
-    "Houston, TX"
-   ],
-   "areas": [
-    "tx",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 68000,
-    "hi": 95000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 3,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-09-28"
+   "firstSeen": "2026-12-29"
   },
   {
    "feed": "ashby/1x",
@@ -47926,7 +47880,11 @@
     "us"
    ],
    "work": "",
-   "pay": null,
+   "pay": {
+    "lo": 100000,
+    "hi": 130000,
+    "cur": "$"
+   },
    "usPerson": true,
    "read": true,
    "skills": [
@@ -55811,38 +55769,6 @@
    "firstSeen": "2026-08-10"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "8116188",
-   "company": "Waymo",
-   "title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
-   "cat": "mechanical",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8116188",
-   "posted": "2026-08-10",
-   "places": [
-    "Mountain View, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 230000,
-    "hi": 284000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "fea"
-   ],
-   "years": 12,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-10"
-  },
-  {
    "feed": "lever/zoox",
    "id": "de43fa7a-1cf2-41b9-ba99-244f699e3870",
    "company": "Zoox",
@@ -56027,32 +55953,6 @@
     "linux"
    ],
    "years": 4,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-07"
-  },
-  {
-   "feed": "greenhouse/flyzipline",
-   "id": "7833503003",
-   "company": "Zipline",
-   "title": "Head of Product Operations",
-   "cat": "product",
-   "level": "Director and up",
-   "url": "https://www.zipline.com/open-roles/7833503003?gh_jid=7833503003",
-   "posted": "2026-08-07",
-   "places": [
-    "South San Francisco, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 10,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-08-07"
@@ -58753,38 +58653,6 @@
    "firstSeen": "2026-07-27"
   },
   {
-   "feed": "ashby/1x",
-   "id": "fb9e6beb-e4b8-4b1a-bc0a-beab5b9f86b8",
-   "company": "1X",
-   "title": "Staff Engineer — Loads & Dynamics",
-   "cat": "controls",
-   "level": "Staff and principal",
-   "url": "https://jobs.ashbyhq.com/1x/fb9e6beb-e4b8-4b1a-bc0a-beab5b9f86b8",
-   "posted": "2026-07-27",
-   "places": [
-    "San Carlos, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 207000,
-    "hi": 253000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "fea"
-   ],
-   "years": null,
-   "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-07-27"
-  },
-  {
    "feed": "ashby/physicalintelligence",
    "id": "17107519-0e50-430a-b742-200f08388d29",
    "company": "Physical Intelligence",
@@ -59575,33 +59443,6 @@
    "firstSeen": "2026-07-21"
   },
   {
-   "feed": "greenhouse/figureai",
-   "id": "4698860006",
-   "company": "Figure",
-   "title": "Firmware Integration Engineer, Asia",
-   "cat": "electrical",
-   "level": "",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4698860006",
-   "posted": "2026-07-21",
-   "places": [
-    "Asia"
-   ],
-   "areas": [],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "can"
-   ],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-07-21"
-  },
-  {
    "feed": "ashby/bedrock-robotics",
    "id": "5516dd68-5507-421a-8b10-4f45bc9b7bd5",
    "company": "Bedrock Robotics",
@@ -59923,43 +59764,6 @@
     "cpp"
    ],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-07-21"
-  },
-  {
-   "feed": "greenhouse/wing",
-   "id": "8604818002",
-   "company": "Wing",
-   "title": "Machine Learning Engineer, Perception",
-   "cat": "learning",
-   "level": "",
-   "url": "https://wing.com/careers/8604818002?gh_jid=8604818002",
-   "posted": "2026-07-21",
-   "places": [
-    "Palo Alto, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 190000,
-    "hi": 202000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "pytorch",
-    "jax",
-    "vla",
-    "cv"
-   ],
-   "years": 3,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-07-21"
@@ -62227,42 +62031,6 @@
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-07-13"
-  },
-  {
-   "feed": "greenhouse/waymo",
-   "id": "8056720",
-   "company": "Waymo",
-   "title": "Staff Machine Learning Engineer, Simulation",
-   "cat": "learning",
-   "level": "Staff and principal",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8056720",
-   "posted": "2026-07-13",
-   "places": [
-    "Mountain View, CA",
-    "New York, NY"
-   ],
-   "areas": [
-    "bay",
-    "nyc",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 251000,
-    "hi": 310000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "rl"
-   ],
    "years": 5,
    "phd": false,
    "openings": 1,
@@ -69260,6 +69028,40 @@
    "firstSeen": "2026-05-04"
   },
   {
+   "feed": "greenhouse/motional",
+   "id": "7721475003",
+   "company": "Motional",
+   "title": "Senior AV Test Engineer",
+   "cat": "systems",
+   "level": "Senior and lead",
+   "url": "https://motional.com/open-positions/?gh_jid=7721475003#/7721475003",
+   "posted": "2026-05-04",
+   "places": [
+    "Las Vegas, Nevada"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 125000,
+    "hi": 160000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "cpp",
+    "python",
+    "linux",
+    "safety"
+   ],
+   "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
    "feed": "greenhouse/nuro",
    "id": "7875059",
    "company": "Nuro",
@@ -73021,45 +72823,6 @@
    "firstSeen": "2026-02-06"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "7595124",
-   "company": "Waymo",
-   "title": "Staff Machine Learning Engineer – VLM/LLM",
-   "cat": "learning",
-   "level": "Staff and principal",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7595124",
-   "posted": "2026-02-06",
-   "places": [
-    "Mountain View, CA",
-    "San Francisco, CA",
-    "New York City, NY"
-   ],
-   "areas": [
-    "bay",
-    "nyc",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 238000,
-    "hi": 302000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "pytorch",
-    "jax",
-    "rl"
-   ],
-   "years": 5,
-   "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-02-06"
-  },
-  {
    "feed": "ashby/sereact",
    "id": "0d1eb70a-12e1-4e0c-b4fe-66b74e0fce16",
    "company": "Sereact",
@@ -73145,6 +72908,36 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-02-03"
+  },
+  {
+   "feed": "greenhouse/flyzipline",
+   "id": "7616572003",
+   "company": "Zipline",
+   "title": "Field Sales Representative, Flex",
+   "cat": "business",
+   "level": "",
+   "url": "https://www.zipline.com/open-roles/7616572003?gh_jid=7616572003",
+   "posted": "2026-02-03",
+   "places": [
+    "Phoenix, AZ",
+    "Remote in"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "Remote",
+   "pay": {
+    "lo": 150000,
+    "hi": 160000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 2,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-29"
   },
   {
    "feed": "greenhouse/outrider",
@@ -74428,40 +74221,6 @@
    "firstSeen": "2025-12-19"
   },
   {
-   "feed": "greenhouse/waymo",
-   "id": "7477172",
-   "company": "Waymo",
-   "title": "Senior Software Engineer, Quantitative Evaluations",
-   "cat": "software",
-   "level": "Senior and lead",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7477172",
-   "posted": "2025-12-18",
-   "places": [
-    "Mountain View, CA",
-    "San Francisco, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 204000,
-    "hi": 259000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python"
-   ],
-   "years": 2,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2025-12-18"
-  },
-  {
    "feed": "lever/field-ai",
    "id": "d838dfa0-d9d6-4463-88c3-039dbb83475c",
    "company": "FieldAI",
@@ -75700,6 +75459,38 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2025-11-14"
+  },
+  {
+   "feed": "ashby/sunday",
+   "id": "2fe17ac9-2fa6-4675-9961-c79d3205953f",
+   "company": "Sunday",
+   "title": "Electrical Engineer",
+   "cat": "electrical",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/sunday/2fe17ac9-2fa6-4675-9961-c79d3205953f",
+   "posted": "2025-11-13",
+   "places": [
+    "Redwood City, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 150000,
+    "hi": 300000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "altium"
+   ],
+   "years": 2,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-14"
   },
   {
    "feed": "greenhouse/figureai",
