@@ -1,6 +1,396 @@
 {
- "checked": "2026-12-30T10:54:03.779Z",
+ "checked": "2026-12-31T10:55:04.549Z",
  "jobs": [
+  {
+   "feed": "ashby/tutor-intelligence",
+   "id": "3e32234c-7798-4a92-9cea-9dc30cd898c8",
+   "company": "Tutor Intelligence",
+   "title": "Mechanical Engineer, Robotics",
+   "cat": "mechanical",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/3e32234c-7798-4a92-9cea-9dc30cd898c8",
+   "posted": "2026-12-31",
+   "places": [
+    "Watertown, MA"
+   ],
+   "areas": [
+    "boston",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 145000,
+    "hi": 185000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/tutor-intelligence",
+   "id": "a76329b0-b3bb-44bc-a682-84c858478611",
+   "company": "Tutor Intelligence",
+   "title": "Electrical Engineer, Robotics (Early Career)",
+   "cat": "electrical",
+   "level": "Entry level",
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611",
+   "posted": "2026-12-31",
+   "places": [
+    "Watertown, MA"
+   ],
+   "areas": [
+    "boston",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 115000,
+    "hi": 135000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/tutor-intelligence",
+   "id": "c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
+   "company": "Tutor Intelligence",
+   "title": "Mechanical Engineer, Robotics (Early Career)",
+   "cat": "mechanical",
+   "level": "Entry level",
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/c5dbb1e8-9440-4c20-b712-3ebc52f9dff2",
+   "posted": "2026-12-31",
+   "places": [
+    "Watertown, MA"
+   ],
+   "areas": [
+    "boston",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 115000,
+    "hi": 135000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/tutor-intelligence",
+   "id": "f1617cc7-e249-4fef-ab4b-5c13963903a6",
+   "company": "Tutor Intelligence",
+   "title": "Member of Technical Staff, Agentic Hardware Design",
+   "cat": "mechanical",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/f1617cc7-e249-4fef-ab4b-5c13963903a6",
+   "posted": "2026-12-31",
+   "places": [
+    "Watertown, MA"
+   ],
+   "areas": [
+    "boston",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 120000,
+    "hi": 180000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/tutor-intelligence",
+   "id": "fb58df4b-e7dd-4cc3-a89d-0dab923009c0",
+   "company": "Tutor Intelligence",
+   "title": "Electrical Engineer, Robotics",
+   "cat": "electrical",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/tutor-intelligence/fb58df4b-e7dd-4cc3-a89d-0dab923009c0",
+   "posted": "2026-12-31",
+   "places": [
+    "Watertown, MA"
+   ],
+   "areas": [
+    "boston",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 145000,
+    "hi": 185000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": null,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/brinc",
+   "id": "2959c701-f984-4af2-9e63-a6fceca714a4",
+   "company": "BRINC",
+   "title": "Senior Electrical Engineer, Hardware",
+   "cat": "electrical",
+   "level": "Senior and lead",
+   "url": "https://jobs.ashbyhq.com/brinc/2959c701-f984-4af2-9e63-a6fceca714a4",
+   "posted": "2026-12-30",
+   "places": [
+    "Seattle, WA"
+   ],
+   "areas": [
+    "sea",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 160000,
+    "hi": 200000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "fpga"
+   ],
+   "years": 8,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/standardbots",
+   "id": "3448071a-9be2-43b7-9541-56afe1a5d54a",
+   "company": "Standard Bots",
+   "title": "Field Marketing Manager - East",
+   "cat": "business",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/StandardBots/3448071a-9be2-43b7-9541-56afe1a5d54a",
+   "posted": "2026-12-30",
+   "places": [
+    "New York City, NY"
+   ],
+   "areas": [
+    "nyc",
+    "us"
+   ],
+   "work": "Hybrid",
+   "pay": {
+    "lo": 150000,
+    "hi": 180000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "greenhouse/figureai",
+   "id": "4739321006",
+   "company": "Figure",
+   "title": "PCB Layout Designer",
+   "cat": "product",
+   "level": "",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4739321006",
+   "posted": "2026-12-30",
+   "places": [
+    "San Jose, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 150000,
+    "hi": 250000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "altium"
+   ],
+   "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/rhoda-ai",
+   "id": "812d6215-6e6e-46b9-b9ae-0d44deb5844f",
+   "company": "Rhoda AI",
+   "title": "VP of Manufacturing & Operations",
+   "cat": "make",
+   "level": "Director and up",
+   "url": "https://jobs.ashbyhq.com/rhoda-ai/812d6215-6e6e-46b9-b9ae-0d44deb5844f",
+   "posted": "2026-12-30",
+   "places": [
+    "Sunnyvale, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 300000,
+    "hi": 375000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 12,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8472130",
+   "company": "Waymo",
+   "title": "Business Data Scientist 5",
+   "cat": "learning",
+   "level": "",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8472130",
+   "posted": "2026-12-30",
+   "places": [
+    "PERM - N/A"
+   ],
+   "areas": [],
+   "work": "",
+   "pay": {
+    "lo": 230000,
+    "hi": 242000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "python"
+   ],
+   "years": 6,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8495501",
+   "company": "Waymo",
+   "title": "Senior Staff Software Engineer, Machine Learning, Post Training",
+   "cat": "learning",
+   "level": "Staff and principal",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8495501",
+   "posted": "2026-12-30",
+   "places": [
+    "Mountain View, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 298000,
+    "hi": 368000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "rl"
+   ],
+   "years": 8,
+   "phd": true,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "greenhouse/pathrobotics",
+   "id": "9003606002",
+   "company": "Path Robotics",
+   "title": "Indirect Procurement",
+   "cat": "make",
+   "level": "",
+   "url": "https://boards.greenhouse.io/pathrobotics/jobs/9003606002?gh_jid=9003606002",
+   "posted": "2026-12-30",
+   "places": [
+    "Columbus, Ohio, United States"
+   ],
+   "areas": [
+    "us"
+   ],
+   "work": "",
+   "pay": null,
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 5,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "feed": "ashby/standardbots",
+   "id": "c4a37503-676f-4b4f-93bc-5ef09abaa768",
+   "company": "Standard Bots",
+   "title": "Developer Relations Manager - West",
+   "cat": "software",
+   "level": "",
+   "url": "https://jobs.ashbyhq.com/StandardBots/c4a37503-676f-4b4f-93bc-5ef09abaa768",
+   "posted": "2026-12-30",
+   "places": [
+    "San Francisco, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "Remote",
+   "pay": {
+    "lo": 165000,
+    "hi": 185000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 4,
+   "phd": false,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
+  },
   {
    "feed": "lever/picklerobot",
    "id": "4d24a565-0603-425c-9f73-8cfb7c61703b",
@@ -531,32 +921,6 @@
    "firstSeen": "2026-12-29"
   },
   {
-   "feed": "ashby/dyna-robotics",
-   "id": "82eaa835-7562-4abb-854c-58d584b14e5e",
-   "company": "Dyna Robotics",
-   "title": "People Ops Specialist",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/dyna-robotics/82eaa835-7562-4abb-854c-58d584b14e5e",
-   "posted": "2026-12-27",
-   "places": [
-    "Redwood City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-27"
-  },
-  {
    "feed": "ashby/brinc",
    "id": "c889bede-9d41-41c2-9f20-2d0c0bf0cac1",
    "company": "BRINC",
@@ -741,38 +1105,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-25"
-  },
-  {
-   "feed": "ashby/brinc",
-   "id": "4ffc380f-5194-4475-ae00-141b5c8b41bc",
-   "company": "BRINC",
-   "title": "Senior Electrical Engineer, Hardware",
-   "cat": "electrical",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/brinc/4ffc380f-5194-4475-ae00-141b5c8b41bc",
-   "posted": "2026-12-24",
-   "places": [
-    "Seattle, WA"
-   ],
-   "areas": [
-    "sea",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 170000,
-    "hi": 230000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "fpga"
-   ],
-   "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-09-08"
   },
   {
    "feed": "ashby/sereact",
@@ -1187,35 +1519,6 @@
    "firstSeen": "2026-12-24"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84",
-   "company": "Skydio",
-   "title": "Army Enterprise Account Manager",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84",
-   "posted": "2026-12-23",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 112000,
-    "hi": 155000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-23"
-  },
-  {
    "feed": "ashby/wayve",
    "id": "729822bd-d787-4010-bd4d-f662fdfed8eb",
    "company": "Wayve",
@@ -1319,13 +1622,13 @@
    "posted": "2026-12-23",
    "places": [
     "Las Vegas, Nevada",
-    "Boston, MA",
-    "Pittsburgh, PA"
+    "Pittsburgh, PA",
+    "Boston, MA"
    ],
    "areas": [
     "us",
-    "boston",
-    "pgh"
+    "pgh",
+    "boston"
    ],
    "work": "",
    "pay": {
@@ -2662,37 +2965,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "feed": "ashby/1x",
-   "id": "421c77d6-8ad6-481b-ac9d-570cd37150cb",
-   "company": "1X",
-   "title": "Recruiter — Skilled Trades",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/1x/421c77d6-8ad6-481b-ac9d-570cd37150cb",
-   "posted": "2026-12-21",
-   "places": [
-    "San Carlos, CA",
-    "Hayward, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 122000,
-    "hi": 150000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-21"
-  },
-  {
    "feed": "greenhouse/figureai",
    "id": "4737891006",
    "company": "Figure",
@@ -3400,36 +3672,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "feed": "ashby/tutor-intelligence",
-   "id": "ce897be6-e6e5-417f-990f-1021f2e534e1",
-   "company": "Tutor Intelligence",
-   "title": "Electrical Engineer, Robotics (Early Career)",
-   "cat": "electrical",
-   "level": "Entry level",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1",
-   "posted": "2026-12-20",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 115000,
-    "hi": 135000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "feed": "ashby/1x",
    "id": "dde9aabc-bfed-4e12-b339-376458dca50e",
    "company": "1X",
@@ -3457,36 +3699,6 @@
     "python"
    ],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "e735c679-a9da-4b3b-acf1-59e92e30a6d8",
-   "company": "Tutor Intelligence",
-   "title": "Mechanical Engineer, Robotics (Early Career)",
-   "cat": "mechanical",
-   "level": "Entry level",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/e735c679-a9da-4b3b-acf1-59e92e30a6d8",
-   "posted": "2026-12-20",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 115000,
-    "hi": 135000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-20"
@@ -4162,37 +4374,6 @@
    "firstSeen": "2026-12-18"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "6849b232-4827-4757-a7f2-e26658d59bac",
-   "company": "Skydio",
-   "title": "Manager, Program Management - Department of Corrections",
-   "cat": "product",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/6849b232-4827-4757-a7f2-e26658d59bac",
-   "posted": "2026-12-18",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 165000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cv"
-   ],
-   "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-18"
-  },
-  {
    "feed": "ashby/standardbots",
    "id": "6e200bbc-52e0-4b75-928b-43fcc652bd48",
    "company": "Standard Bots",
@@ -4250,35 +4431,6 @@
     "dfm"
    ],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "8026a62e-1732-4d95-a1df-5b36c5376d5f",
-   "company": "Skydio",
-   "title": "Air Force Enterprise Account Executive",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/8026a62e-1732-4d95-a1df-5b36c5376d5f",
-   "posted": "2026-12-18",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 112000,
-    "hi": 150000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-18"
@@ -5023,8 +5175,8 @@
    "posted": "2026-12-17",
    "places": [
     "Sunnyvale, CA",
-    "Remote",
-    "Austin, TX"
+    "Austin, TX",
+    "Remote"
    ],
    "areas": [
     "bay",
@@ -6582,20 +6734,20 @@
   },
   {
    "feed": "greenhouse/auterion",
-   "id": "8989545002",
+   "id": "8989541002",
    "company": "Auterion",
    "title": "Event Coordinator",
    "cat": "business",
    "level": "",
-   "url": "https://auterion.com/company/careers-open-position/8989545002?gh_jid=8989545002",
+   "url": "https://auterion.com/company/careers-open-position/8989541002?gh_jid=8989541002",
    "posted": "2026-12-16",
    "places": [
-    "Munich, DE",
-    "Arlington, VA"
+    "Arlington, VA",
+    "Munich, DE"
    ],
    "areas": [
-    "eu",
-    "us"
+    "us",
+    "eu"
    ],
    "work": "",
    "pay": null,
@@ -6605,7 +6757,7 @@
    "years": 3,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "ashby/machina-labs",
@@ -6639,35 +6791,6 @@
     "dfm"
    ],
    "years": 0,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-16"
-  },
-  {
-   "feed": "ashby/machina-labs",
-   "id": "8faca398-2f23-4877-bb9d-be39ff97690c",
-   "company": "Machina Labs",
-   "title": "IT Support Specialist",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/Machina-Labs/8faca398-2f23-4877-bb9d-be39ff97690c",
-   "posted": "2026-12-16",
-   "places": [
-    "Chatsworth, CA"
-   ],
-   "areas": [
-    "la",
-    "us"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": true,
-   "read": true,
-   "skills": [
-    "python",
-    "linux"
-   ],
-   "years": 2,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-16"
@@ -7730,6 +7853,43 @@
    "firstSeen": "2026-12-14"
   },
   {
+   "feed": "greenhouse/apptronik",
+   "id": "6118867004",
+   "company": "Apptronik",
+   "title": "Senior Electrical Engineer - Dexterity",
+   "cat": "electrical",
+   "level": "Senior and lead",
+   "url": "https://boards.greenhouse.io/apptronik/jobs/6118867004?gh_jid=6118867004",
+   "posted": "2026-12-14",
+   "places": [
+    "Austin, TX",
+    "Sunnyvale, CA"
+   ],
+   "areas": [
+    "tx",
+    "us",
+    "bay"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 215000,
+    "hi": 260000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "can",
+    "ethercat",
+    "altium",
+    "dfm"
+   ],
+   "years": 8,
+   "phd": true,
+   "openings": 2,
+   "firstSeen": "2026-12-31"
+  },
+  {
    "feed": "greenhouse/agilityrobotics",
    "id": "6290492004",
    "company": "Agility Robotics",
@@ -7794,43 +7954,6 @@
    "phd": false,
    "openings": 2,
    "firstSeen": "2026-12-24"
-  },
-  {
-   "feed": "greenhouse/apptronik",
-   "id": "6292130004",
-   "company": "Apptronik",
-   "title": "Senior Electrical Engineer - Dexterity",
-   "cat": "electrical",
-   "level": "Senior and lead",
-   "url": "https://boards.greenhouse.io/apptronik/jobs/6292130004?gh_jid=6292130004",
-   "posted": "2026-12-14",
-   "places": [
-    "Sunnyvale, CA",
-    "Austin, TX"
-   ],
-   "areas": [
-    "bay",
-    "us",
-    "tx"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 215000,
-    "hi": 260000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "can",
-    "ethercat",
-    "altium",
-    "dfm"
-   ],
-   "years": 8,
-   "phd": true,
-   "openings": 2,
-   "firstSeen": "2026-12-30"
   },
   {
    "feed": "ashby/bedrock-robotics",
@@ -8741,36 +8864,6 @@
    "read": true,
    "skills": [],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "8653184b-6d2c-4494-94d2-bef36767c7cd",
-   "company": "Tutor Intelligence",
-   "title": "Member of Technical Staff, Agentic Hardware Design",
-   "cat": "mechanical",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/8653184b-6d2c-4494-94d2-bef36767c7cd",
-   "posted": "2026-12-11",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 120000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-11"
@@ -9787,31 +9880,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "002cfab7-0794-41c1-9257-8539fa2454f3",
-   "company": "Skydio",
-   "title": "Field Marketing Manager",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/002cfab7-0794-41c1-9257-8539fa2454f3",
-   "posted": "2026-12-09",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-09"
-  },
-  {
    "feed": "lever/zoox",
    "id": "052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
    "company": "Zoox",
@@ -9903,35 +9971,6 @@
    "read": true,
    "skills": [],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "3950a007-d8a8-4d9b-ad82-997d76149bf4",
-   "company": "Skydio",
-   "title": "Field Marketing Associate",
-   "cat": "business",
-   "level": "Entry level",
-   "url": "https://jobs.ashbyhq.com/skydio/3950a007-d8a8-4d9b-ad82-997d76149bf4",
-   "posted": "2026-12-09",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 90000,
-    "hi": 110000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-09"
@@ -10237,33 +10276,6 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8407626",
-   "company": "Waymo",
-   "title": "Software Engineer",
-   "cat": "software",
-   "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8407626",
-   "posted": "2026-12-09",
-   "places": [
-    "PERM - N/A"
-   ],
-   "areas": [],
-   "work": "",
-   "pay": {
-    "lo": 205000,
-    "hi": 215000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 3,
-   "phd": false,
-   "openings": 5,
-   "firstSeen": "2026-12-30"
-  },
-  {
-   "feed": "greenhouse/waymo",
    "id": "8458879",
    "company": "Waymo",
    "title": "Staff Product Data Scientist, Expansion",
@@ -10355,6 +10367,33 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-12-09"
+  },
+  {
+   "feed": "greenhouse/waymo",
+   "id": "8472099",
+   "company": "Waymo",
+   "title": "Software Engineer",
+   "cat": "software",
+   "level": "",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8472099",
+   "posted": "2026-12-09",
+   "places": [
+    "PERM - N/A"
+   ],
+   "areas": [],
+   "work": "",
+   "pay": {
+    "lo": 295000,
+    "hi": 310000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [],
+   "years": 6,
+   "phd": false,
+   "openings": 5,
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "greenhouse/waymo",
@@ -10720,35 +10759,6 @@
     "solidworks",
     "dfm"
    ],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "38843342-620b-4e0f-a59d-86cfc834c4ee",
-   "company": "Skydio",
-   "title": "Director of Aviation Regulatory, Flight Operations",
-   "cat": "systems",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/38843342-620b-4e0f-a59d-86cfc834c4ee",
-   "posted": "2026-12-08",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 200000,
-    "hi": 280000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
    "years": 5,
    "phd": false,
    "openings": 1,
@@ -15171,35 +15181,6 @@
    "firstSeen": "2026-12-01"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "717e62ff-9a71-4b4e-9c25-1b23450382d4",
-   "company": "Skydio",
-   "title": "Marketing Operations Manager",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/717e62ff-9a71-4b4e-9c25-1b23450382d4",
-   "posted": "2026-12-01",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 145000,
-    "hi": 175000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-12-01"
-  },
-  {
    "feed": "greenhouse/flyzipline",
    "id": "8109964003",
    "company": "Zipline",
@@ -15898,35 +15879,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "2954650d-7e4b-49be-8982-19c057cf130e",
-   "company": "Skydio",
-   "title": "Solutions Engineer, Federal – U.S. Special Operations Command",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e",
-   "posted": "2026-11-30",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-30"
-  },
-  {
    "feed": "ashby/teleo",
    "id": "4acec2e4-668d-4c9f-a156-20a60d951e3a",
    "company": "Teleo",
@@ -16574,35 +16526,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "b05bf969-67d8-4cf6-aa55-badd60a378d1",
-   "company": "Skydio",
-   "title": "Solutions Engineer, Federal – U.S. Army",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/b05bf969-67d8-4cf6-aa55-badd60a378d1",
-   "posted": "2026-11-30",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-30"
-  },
-  {
    "feed": "ashby/carbon-robotics",
    "id": "eee63959-506e-4214-aeaf-8d5e7bb15667",
    "company": "Carbon Robotics",
@@ -17057,35 +16980,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "30b5608a-06a5-4d00-add6-f7c821c1760c",
-   "company": "Skydio",
-   "title": "Solutions Engineer, Federal – Department of State, Canada and Latin America",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/30b5608a-06a5-4d00-add6-f7c821c1760c",
-   "posted": "2026-11-25",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-25"
-  },
-  {
    "feed": "ashby/humanoid",
    "id": "35654693-cbd5-46a7-ab8e-a530187512fe",
    "company": "Humanoid",
@@ -17177,40 +17071,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "feed": "ashby/tutor-intelligence",
-   "id": "47c168a0-c3aa-416b-9ab4-74bf5139297a",
-   "company": "Tutor Intelligence",
-   "title": "Senior Electrical Manufacturing Engineer",
-   "cat": "electrical",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/47c168a0-c3aa-416b-9ab4-74bf5139297a",
-   "posted": "2026-11-25",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 120000,
-    "hi": 170000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "python",
-    "can",
-    "dfm"
-   ],
-   "years": 7,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-25"
-  },
-  {
    "feed": "lever/anybotics",
    "id": "4b8431a5-565d-4c8f-ab1b-aa66e9861b7a",
    "company": "ANYbotics",
@@ -17236,35 +17096,6 @@
     "safety"
    ],
    "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "60a46f73-4cde-4a78-b39e-650c31b3ff57",
-   "company": "Skydio",
-   "title": "Solutions Engineer, Federal – Department of Homeland Security",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/60a46f73-4cde-4a78-b39e-650c31b3ff57",
-   "posted": "2026-11-25",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": 5,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-25"
@@ -17492,35 +17323,6 @@
    "skills": [],
    "years": null,
    "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-11-25"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "fa95291d-2f29-49b8-866c-c1aae6cdde33",
-   "company": "Skydio",
-   "title": "Solutions Engineer, Federal – U.S. Air Force",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33",
-   "posted": "2026-11-25",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-25"
   },
@@ -19814,35 +19616,6 @@
    "firstSeen": "2026-11-20"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "847629d1-c039-4c54-ac11-efec9c8fbbdd",
-   "company": "Skydio",
-   "title": "Key Account Leader, Public Safety T1200",
-   "cat": "systems",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/847629d1-c039-4c54-ac11-efec9c8fbbdd",
-   "posted": "2026-11-20",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 110000,
-    "hi": 137000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-20"
-  },
-  {
    "feed": "greenhouse/wing",
    "id": "8935913002",
    "company": "Wing",
@@ -20725,35 +20498,6 @@
    "firstSeen": "2026-11-18"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "2aef75a9-8ef4-4619-87c8-16ac799e7de1",
-   "company": "Skydio",
-   "title": "Program Manager, DFR - DOJ",
-   "cat": "product",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/2aef75a9-8ef4-4619-87c8-16ac799e7de1",
-   "posted": "2026-11-18",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-18"
-  },
-  {
    "feed": "greenhouse/avride",
    "id": "4512109009",
    "company": "Avride",
@@ -21249,35 +20993,6 @@
    "read": true,
    "skills": [],
    "years": 10,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-18"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "90bc9a71-6e4d-438f-af69-ccc522cc144d",
-   "company": "Skydio",
-   "title": "Solutions Engineer - Commercial, Site Security",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/90bc9a71-6e4d-438f-af69-ccc522cc144d",
-   "posted": "2026-11-18",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 190000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-18"
@@ -22314,65 +22029,6 @@
    "firstSeen": "2026-11-16"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "4b4218a0-0025-4859-98a2-b6f2a23fc47e",
-   "company": "Skydio",
-   "title": "Solutions Engineer - Highway, Safety, and Transit",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/4b4218a0-0025-4859-98a2-b6f2a23fc47e",
-   "posted": "2026-11-16",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-16"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "4dd00dd8-54ac-4595-a2ae-9efe92c49e27",
-   "company": "Tutor Intelligence",
-   "title": "Sourcing / Component Engineer",
-   "cat": "make",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/4dd00dd8-54ac-4595-a2ae-9efe92c49e27",
-   "posted": "2026-11-16",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 115000,
-    "hi": 150000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-16"
-  },
-  {
    "feed": "greenhouse/agilityrobotics",
    "id": "6261294004",
    "company": "Agility Robotics",
@@ -22459,38 +22115,6 @@
     "python"
    ],
    "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-16"
-  },
-  {
-   "feed": "ashby/standardbots",
-   "id": "75e22912-268d-4d2a-9531-986fb5ba34cd",
-   "company": "Standard Bots",
-   "title": "Applications Engineering Manager (West Coast)",
-   "cat": "field",
-   "level": "Manager",
-   "url": "https://jobs.ashbyhq.com/StandardBots/75e22912-268d-4d2a-9531-986fb5ba34cd",
-   "posted": "2026-11-16",
-   "places": [
-    "US-West Coast (remote)"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 140000,
-    "hi": 200000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "python",
-    "plc"
-   ],
-   "years": 5,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-16"
@@ -22667,36 +22291,6 @@
    "pay": {
     "lo": 110000,
     "hi": 150000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-16"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "ca851e37-29a8-4697-8fa2-748eb3add7a2",
-   "company": "Tutor Intelligence",
-   "title": "Production Program Manager – Robotics Assembly",
-   "cat": "product",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/ca851e37-29a8-4697-8fa2-748eb3add7a2",
-   "posted": "2026-11-16",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 145000,
-    "hi": 180000,
     "cur": "$"
    },
    "usPerson": false,
@@ -24012,35 +23606,6 @@
    "firstSeen": "2026-11-12"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "6b84efe9-5804-4ea6-8e71-03b4d4178fff",
-   "company": "Skydio",
-   "title": "Sales Director, Emerging Markets",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/6b84efe9-5804-4ea6-8e71-03b4d4178fff",
-   "posted": "2026-11-12",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 172000,
-    "hi": 240000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 7,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-12"
-  },
-  {
    "feed": "ashby/oxa",
    "id": "6ff4565c-7add-4f05-89a8-1277954d61cf",
    "company": "Oxa",
@@ -24068,6 +23633,43 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-12"
+  },
+  {
+   "feed": "greenhouse/motional",
+   "id": "7782262003",
+   "company": "Motional",
+   "title": "Senior Engineer",
+   "cat": "mechanical",
+   "level": "Senior and lead",
+   "url": "https://motional.com/open-positions/?gh_jid=7782262003#/7782262003",
+   "posted": "2026-11-12",
+   "places": [
+    "Boston, MA",
+    "Remote U.S.",
+    "Pittsburgh, PA"
+   ],
+   "areas": [
+    "boston",
+    "us",
+    "pgh"
+   ],
+   "work": "Remote",
+   "pay": {
+    "lo": 190000,
+    "hi": 244800,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "cpp",
+    "slam",
+    "planning"
+   ],
+   "years": null,
+   "phd": false,
+   "openings": 4,
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "ashby/havocai",
@@ -24100,43 +23702,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-12"
-  },
-  {
-   "feed": "greenhouse/motional",
-   "id": "8201840003",
-   "company": "Motional",
-   "title": "Senior Engineer",
-   "cat": "mechanical",
-   "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8201840003#/8201840003",
-   "posted": "2026-11-12",
-   "places": [
-    "Pittsburgh, PA",
-    "Remote U.S.",
-    "Boston, MA"
-   ],
-   "areas": [
-    "pgh",
-    "us",
-    "boston"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 120594,
-    "hi": 170000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "linux",
-    "can",
-    "safety"
-   ],
-   "years": null,
-   "phd": false,
-   "openings": 4,
-   "firstSeen": "2026-12-30"
   },
   {
    "feed": "greenhouse/motional",
@@ -24320,31 +23885,6 @@
     "linux"
    ],
    "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "8ace811c-afdf-41ac-bb6d-59f0de6a11aa",
-   "company": "Skydio",
-   "title": "Sales Director, Site Security",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/8ace811c-afdf-41ac-bb6d-59f0de6a11aa",
-   "posted": "2026-11-12",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 7,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-12"
@@ -26002,36 +25542,6 @@
    "firstSeen": "2026-11-09"
   },
   {
-   "feed": "lever/agtonomy",
-   "id": "aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
-   "company": "Agtonomy",
-   "title": "Staff Product Designer",
-   "cat": "product",
-   "level": "Staff and principal",
-   "url": "https://jobs.lever.co/agtonomy/aaf2568b-e3e4-49e9-8ca5-57f6a534e5ab",
-   "posted": "2026-11-09",
-   "places": [
-    "South San Francisco, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 175000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-09"
-  },
-  {
    "feed": "lever/zoox",
    "id": "beeb6f55-0d41-4481-a5d8-18b1f9b6657b",
    "company": "Zoox",
@@ -26091,42 +25601,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-09"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "36b021b8-eb90-4eae-9536-1a994c02f4fa",
-   "company": "Tutor Intelligence",
-   "title": "Manufacturing Test Engineer – Robotics",
-   "cat": "systems",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/36b021b8-eb90-4eae-9536-1a994c02f4fa",
-   "posted": "2026-11-08",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 120000,
-    "hi": 190000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "ros",
-    "python",
-    "linux",
-    "can",
-    "ethercat"
-   ],
-   "years": 3,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-08"
   },
   {
    "feed": "ashby/tutor-intelligence",
@@ -27149,35 +26623,6 @@
    "firstSeen": "2026-11-05"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2",
-   "company": "Skydio",
-   "title": "Solutions Engineer – State, Local, Educational (SLED) Campus Security",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2",
-   "posted": "2026-11-05",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 200000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-05"
-  },
-  {
    "feed": "greenhouse/avride",
    "id": "4483495009",
    "company": "Avride",
@@ -27891,35 +27336,6 @@
    "pay": null,
    "usPerson": false,
    "read": false,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "aa31bb69-abd9-4fda-9062-ee6ea6be958f",
-   "company": "Skydio",
-   "title": "Solutions Specialist, Corrections",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/aa31bb69-abd9-4fda-9062-ee6ea6be958f",
-   "posted": "2026-11-05",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 200000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
    "skills": [],
    "years": null,
    "phd": false,
@@ -29732,60 +29148,6 @@
    "firstSeen": "2026-11-03"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "0e870dbe-594e-499a-bbff-de2fd8466722",
-   "company": "Skydio",
-   "title": "Key Account Director, T1200 (West)",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/0e870dbe-594e-499a-bbff-de2fd8466722",
-   "posted": "2026-11-02",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 144000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 4,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "feed": "ashby/robco",
-   "id": "1a170bc1-02d9-4d46-9fc0-3cabd4c566e2",
-   "company": "RobCo",
-   "title": "Automation, IT Systems & Security Specialist (m/f/d)",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/robco/1a170bc1-02d9-4d46-9fc0-3cabd4c566e2",
-   "posted": "2026-11-02",
-   "places": [
-    "Munich"
-   ],
-   "areas": [
-    "eu"
-   ],
-   "work": "",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-02"
-  },
-  {
    "feed": "ashby/tutor-intelligence",
    "id": "326065e9-2d2b-4e7c-bccf-2fd994adcbed",
    "company": "Tutor Intelligence",
@@ -29816,36 +29178,6 @@
     "plc"
    ],
    "years": 6,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "3409e03b-2c28-41c5-bceb-5dd2096f2cbe",
-   "company": "Tutor Intelligence",
-   "title": "Electrical Engineer, Robotics",
-   "cat": "electrical",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/3409e03b-2c28-41c5-bceb-5dd2096f2cbe",
-   "posted": "2026-11-02",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 145000,
-    "hi": 185000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-11-02"
@@ -29896,36 +29228,6 @@
    "pay": {
     "lo": 145000,
     "hi": 220000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-02"
-  },
-  {
-   "feed": "ashby/tutor-intelligence",
-   "id": "50653fae-0e41-4f27-901f-748a228a9bd5",
-   "company": "Tutor Intelligence",
-   "title": "Mechanical Engineer, Robotics",
-   "cat": "mechanical",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/50653fae-0e41-4f27-901f-748a228a9bd5",
-   "posted": "2026-11-02",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 145000,
-    "hi": 185000,
     "cur": "$"
    },
    "usPerson": false,
@@ -30244,35 +29546,6 @@
    "firstSeen": "2026-11-02"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "e1d08fe3-0fbf-4b49-9345-0de5402238f2",
-   "company": "Skydio",
-   "title": "Senior Business Development Representative",
-   "cat": "business",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/skydio/e1d08fe3-0fbf-4b49-9345-0de5402238f2",
-   "posted": "2026-11-02",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 60000,
-    "hi": 75000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-11-02"
-  },
-  {
    "feed": "ashby/tutor-intelligence",
    "id": "f1bf56c5-910b-4c6d-84b3-344e7fe3a9e7",
    "company": "Tutor Intelligence",
@@ -30427,39 +29700,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "feed": "ashby/tutor-intelligence",
-   "id": "1fb30ec2-8b2a-44f9-b8ce-27e8b7dd1155",
-   "company": "Tutor Intelligence",
-   "title": "Lead Hardware Engineer – Production",
-   "cat": "make",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/tutor-intelligence/1fb30ec2-8b2a-44f9-b8ce-27e8b7dd1155",
-   "posted": "2026-10-30",
-   "places": [
-    "Watertown, MA"
-   ],
-   "areas": [
-    "boston",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 150000,
-    "hi": 200000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "python",
-    "dfm"
-   ],
-   "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-30"
-  },
-  {
    "feed": "lever/ambirobotics",
    "id": "3b1d169e-5302-488e-b187-095aa364e60f",
    "company": "Ambi Robotics",
@@ -30491,22 +29731,22 @@
   },
   {
    "feed": "greenhouse/formic",
-   "id": "4726216006",
+   "id": "4726219006",
    "company": "Formic",
    "title": "Automation Sales Manager",
    "cat": "business",
    "level": "",
-   "url": "https://job-boards.greenhouse.io/formic/jobs/4726216006",
+   "url": "https://job-boards.greenhouse.io/formic/jobs/4726219006",
    "posted": "2026-10-30",
    "places": [
-    "Michigan",
-    "Kentucky",
+    "Ohio",
     "Indiana",
-    "Ohio"
+    "Michigan",
+    "Kentucky"
    ],
    "areas": [
-    "mi",
-    "us"
+    "us",
+    "mi"
    ],
    "work": "",
    "pay": {
@@ -30520,7 +29760,7 @@
    "years": null,
    "phd": false,
    "openings": 4,
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "ashby/1x",
@@ -31300,35 +30540,6 @@
     "python"
    ],
    "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-29"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "42514cee-ed2a-4f32-aae3-3b497edbf72b",
-   "company": "Skydio",
-   "title": "Sales Director, Utilities",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/42514cee-ed2a-4f32-aae3-3b497edbf72b",
-   "posted": "2026-10-29",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 172000,
-    "hi": 240000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 7,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-29"
@@ -32162,37 +31373,6 @@
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-29"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "eb2f4124-9bd6-49f9-9636-03152c573f7d",
-   "company": "Skydio",
-   "title": "Senior/Staff PCB Layout Engineer",
-   "cat": "electrical",
-   "level": "Staff and principal",
-   "url": "https://jobs.ashbyhq.com/skydio/eb2f4124-9bd6-49f9-9636-03152c573f7d",
-   "posted": "2026-10-29",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 147500,
-    "hi": 210000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "dfm"
-   ],
    "years": null,
    "phd": false,
    "openings": 1,
@@ -33612,12 +32792,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "8247352",
+   "id": "8247216",
    "company": "Waymo",
    "title": "People Strategy Manager",
    "cat": "business",
    "level": "",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247352",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8247216",
    "posted": "2026-10-26",
    "places": [
     "Mountain View, CA",
@@ -33629,17 +32809,17 @@
    ],
    "work": "",
    "pay": {
-    "lo": 159000,
-    "hi": 196000,
+    "lo": 190000,
+    "hi": 234000,
     "cur": "$"
    },
    "usPerson": false,
    "read": true,
    "skills": [],
-   "years": 8,
+   "years": 12,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "ashby/1x",
@@ -34078,37 +33258,6 @@
    "read": true,
    "skills": [],
    "years": 12,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-23"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "8ba69d85-b786-4399-a5c0-ee0969054315",
-   "company": "Skydio",
-   "title": "Network Specialist - Launch Team",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/8ba69d85-b786-4399-a5c0-ee0969054315",
-   "posted": "2026-10-23",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 100000,
-    "hi": 145000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "linux"
-   ],
-   "years": 4,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-23"
@@ -34887,35 +34036,6 @@
    "firstSeen": "2026-10-22"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "a7ca1770-2cdc-45f6-b69a-dac9c449955f",
-   "company": "Skydio",
-   "title": "Key Account Director, Majors West",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/a7ca1770-2cdc-45f6-b69a-dac9c449955f",
-   "posted": "2026-10-22",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 144000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 4,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-22"
-  },
-  {
    "feed": "lever/waabi",
    "id": "c3aba94e-3718-42e3-a4d5-a17a062929ab",
    "company": "Waabi",
@@ -35255,35 +34375,6 @@
    ],
    "years": 5,
    "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "68c4c95b-7380-41cb-813f-3d535fc0a9c7",
-   "company": "Skydio",
-   "title": "Key Account Director, Small Cities (East)",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/68c4c95b-7380-41cb-813f-3d535fc0a9c7",
-   "posted": "2026-10-21",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 144000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 4,
-   "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-21"
   },
@@ -35764,7 +34855,7 @@
     "bay",
     "us"
    ],
-   "work": "Remote",
+   "work": "Hybrid",
    "pay": {
     "lo": 190000,
     "hi": 250000,
@@ -35813,35 +34904,6 @@
    ],
    "years": null,
    "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-10-21"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "ebb59c8f-5231-4461-a8c1-f991723f0ed2",
-   "company": "Skydio",
-   "title": "Key Account Director, Campus",
-   "cat": "business",
-   "level": "Director and up",
-   "url": "https://jobs.ashbyhq.com/skydio/ebb59c8f-5231-4461-a8c1-f991723f0ed2",
-   "posted": "2026-10-21",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 144000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 4,
-   "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-21"
   },
@@ -36857,35 +35919,6 @@
     "pytorch"
    ],
    "years": 3,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-19"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "bee8ad98-8b08-4d3c-b2ea-c581e52f91ea",
-   "company": "Skydio",
-   "title": "Senior Salesforce Engineer",
-   "cat": "mechanical",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/skydio/bee8ad98-8b08-4d3c-b2ea-c581e52f91ea",
-   "posted": "2026-10-19",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 155000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 6,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-19"
@@ -37965,22 +36998,22 @@
   },
   {
    "feed": "greenhouse/motional",
-   "id": "8034479003",
+   "id": "8034478003",
    "company": "Motional",
    "title": "Senior Onboard Vehicle Network Engineer",
    "cat": "software",
    "level": "Senior and lead",
-   "url": "https://motional.com/open-positions/?gh_jid=8034479003#/8034479003",
+   "url": "https://motional.com/open-positions/?gh_jid=8034478003#/8034478003",
    "posted": "2026-10-15",
    "places": [
-    "Las Vegas, Nevada",
+    "Pittsburgh, PA",
     "Boston, MA",
-    "Pittsburgh, PA"
+    "Las Vegas, Nevada"
    ],
    "areas": [
+    "pgh",
     "us",
-    "boston",
-    "pgh"
+    "boston"
    ],
    "work": "",
    "pay": {
@@ -37999,7 +37032,7 @@
    "years": null,
    "phd": false,
    "openings": 3,
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "greenhouse/flyzipline",
@@ -39239,35 +38272,6 @@
    "firstSeen": "2026-10-14"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "f2ab97ab-770e-4fc4-892f-4d5b3769b619",
-   "company": "Skydio",
-   "title": "Solutions Engineer - Federal Civilian Agencies",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/f2ab97ab-770e-4fc4-892f-4d5b3769b619",
-   "posted": "2026-10-14",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 200000,
-    "cur": "$"
-   },
-   "usPerson": true,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-14"
-  },
-  {
    "feed": "ashby/bedrock-robotics",
    "id": "fa51a34d-a4c5-4c46-99db-9556d1016f8b",
    "company": "Bedrock Robotics",
@@ -40025,40 +39029,6 @@
   },
   {
    "feed": "greenhouse/nuro",
-   "id": "8263455",
-   "company": "Nuro",
-   "title": "Senior Software Engineer, Pose",
-   "cat": "software",
-   "level": "Senior and lead",
-   "url": "https://nuro.ai/careersitem?gh_jid=8263455",
-   "posted": "2026-10-12",
-   "places": [
-    "Mountain View, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 193930,
-    "hi": 291150,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "cpp",
-    "python",
-    "fusion"
-   ],
-   "years": 3,
-   "phd": true,
-   "openings": 1,
-   "firstSeen": "2026-10-12"
-  },
-  {
-   "feed": "greenhouse/nuro",
    "id": "8263630",
    "company": "Nuro",
    "title": "Autonomy Engineering Recruiting Manager",
@@ -40715,35 +39685,6 @@
    "read": true,
    "skills": [],
    "years": 8,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-08"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "4538c882-3ff9-479a-8400-caa9b8506066",
-   "company": "Skydio",
-   "title": "Strategic Account Manager – Enterprise Security",
-   "cat": "business",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/4538c882-3ff9-479a-8400-caa9b8506066",
-   "posted": "2026-10-08",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 144000,
-    "hi": 180000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-08"
@@ -43393,64 +42334,6 @@
    "firstSeen": "2026-10-02"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "384a0790-d08c-4476-8518-bd0caca725b2",
-   "company": "Skydio",
-   "title": "Sr. Operations Specialist – Launch Team",
-   "cat": "business",
-   "level": "Senior and lead",
-   "url": "https://jobs.ashbyhq.com/skydio/384a0790-d08c-4476-8518-bd0caca725b2",
-   "posted": "2026-10-02",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 125000,
-    "hi": 170000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 3,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-02"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "3a04cc3a-0474-4500-8c61-330e25da45f8",
-   "company": "Skydio",
-   "title": "Solutions Engineer - State, Local, Educational (SLED)",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/3a04cc3a-0474-4500-8c61-330e25da45f8",
-   "posted": "2026-10-02",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-02"
-  },
-  {
    "feed": "ashby/wayve",
    "id": "424ef55e-7efc-45bd-8f8c-48b8b51cb617",
    "company": "Wayve",
@@ -43601,35 +42484,6 @@
    "skills": [
     "python"
    ],
-   "years": null,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-02"
-  },
-  {
-   "feed": "ashby/skydio",
-   "id": "58f2986c-863f-4afb-8d6e-037fbf777394",
-   "company": "Skydio",
-   "title": "Solutions Engineer - Commercial",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/58f2986c-863f-4afb-8d6e-037fbf777394",
-   "posted": "2026-10-02",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 150000,
-    "hi": 225000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
    "years": null,
    "phd": false,
    "openings": 1,
@@ -44420,38 +43274,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-10-02"
-  },
-  {
-   "feed": "greenhouse/figureai",
-   "id": "4718506006",
-   "company": "Figure",
-   "title": "PCB Layout Designer",
-   "cat": "product",
-   "level": "",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4718506006",
-   "posted": "2026-10-01",
-   "places": [
-    "San Jose, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "",
-   "pay": {
-    "lo": 150000,
-    "hi": 250000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "altium"
-   ],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-10-01"
   },
   {
    "feed": "greenhouse/agilityrobotics",
@@ -47433,12 +46255,12 @@
   },
   {
    "feed": "greenhouse/waymo",
-   "id": "7540809",
+   "id": "8209835",
    "company": "Waymo",
    "title": "Staff Tech Lead Software Engineer, Vehicle Realism Platform",
    "cat": "software",
    "level": "Staff and principal",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=7540809",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8209835",
    "posted": "2026-09-18",
    "places": [
     "Mountain View, CA",
@@ -47459,10 +46281,10 @@
    "skills": [
     "cpp"
    ],
-   "years": null,
+   "years": 6,
    "phd": false,
    "openings": 2,
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "greenhouse/waymo",
@@ -47923,6 +46745,38 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-09-16"
+  },
+  {
+   "feed": "greenhouse/nimblerobotics",
+   "id": "4407974009",
+   "company": "Nimble",
+   "title": "Software Engineer III, Cloud Applications",
+   "cat": "software",
+   "level": "",
+   "url": "https://nimble.ai/careers?gh_jid=4407974009",
+   "posted": "2026-09-16",
+   "places": [
+    "San Francisco, CA"
+   ],
+   "areas": [
+    "bay",
+    "us"
+   ],
+   "work": "",
+   "pay": {
+    "lo": 160000,
+    "hi": 210000,
+    "cur": "$"
+   },
+   "usPerson": false,
+   "read": true,
+   "skills": [
+    "k8s"
+   ],
+   "years": 3,
+   "phd": true,
+   "openings": 1,
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "greenhouse/formic",
@@ -53195,37 +52049,6 @@
    "firstSeen": "2026-08-20"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "42b0f6bf-a5c8-416a-80f3-f357964b2955",
-   "company": "Skydio",
-   "title": "Field Support Representative Manager, National Security",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/42b0f6bf-a5c8-416a-80f3-f357964b2955",
-   "posted": "2026-08-20",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 135000,
-    "hi": 165000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "linux"
-   ],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-20"
-  },
-  {
    "feed": "greenhouse/flyzipline",
    "id": "7907178003",
    "company": "Zipline",
@@ -55936,35 +54759,6 @@
    "firstSeen": "2026-08-06"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "18fabe54-7291-4dfa-9fd7-b4d5d2879a32",
-   "company": "Skydio",
-   "title": "Manager, Technical Support",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/18fabe54-7291-4dfa-9fd7-b4d5d2879a32",
-   "posted": "2026-08-06",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 100000,
-    "hi": 130000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 2,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-06"
-  },
-  {
    "feed": "lever/zoox",
    "id": "46c23963-2be1-4037-8f1a-ce87bdccde6d",
    "company": "Zoox",
@@ -57023,29 +55817,6 @@
    "read": true,
    "skills": [],
    "years": 3,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-08-03"
-  },
-  {
-   "feed": "ashby/bedrock-robotics",
-   "id": "eca9c87e-fa5f-4c27-b8ef-4fe8593105ed",
-   "company": "Bedrock Robotics",
-   "title": "Fleet Operations Regional Manager - Eastern Region",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/eca9c87e-fa5f-4c27-b8ef-4fe8593105ed",
-   "posted": "2026-08-03",
-   "places": [
-    "Remote"
-   ],
-   "areas": [],
-   "work": "Remote",
-   "pay": null,
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
    "phd": false,
    "openings": 1,
    "firstSeen": "2026-08-03"
@@ -61506,38 +60277,6 @@
    "firstSeen": "2026-07-15"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "b00f626d-d88c-49b1-8868-7cc8a1aaf579",
-   "company": "Skydio",
-   "title": "Drone Platform Integration & Network Support Engineer",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/b00f626d-d88c-49b1-8868-7cc8a1aaf579",
-   "posted": "2026-07-15",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 103000,
-    "hi": 145000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "python",
-    "linux"
-   ],
-   "years": 4,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-07-15"
-  },
-  {
    "feed": "greenhouse/figureai",
    "id": "4696724006",
    "company": "Figure",
@@ -61837,29 +60576,6 @@
     "hi": 220000,
     "cur": "$"
    },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 5,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-07-13"
-  },
-  {
-   "feed": "ashby/bedrock-robotics",
-   "id": "85673a43-e020-4056-8876-df9798989525",
-   "company": "Bedrock Robotics",
-   "title": "Fleet Operations Regional Manager - Central Region",
-   "cat": "field",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/85673a43-e020-4056-8876-df9798989525",
-   "posted": "2026-07-13",
-   "places": [
-    "Remote"
-   ],
-   "areas": [],
-   "work": "Remote",
-   "pay": null,
    "usPerson": false,
    "read": true,
    "skills": [],
@@ -67531,8 +66247,8 @@
    "feed": "ashby/rhoda-ai",
    "id": "985ceeb2-1fa7-44ab-b2d4-487c9516970b",
    "company": "Rhoda AI",
-   "title": "Research Member of Technical Staff- Applied Research",
-   "cat": "software",
+   "title": "Research Member of Technical Staff - Efficient Modeling",
+   "cat": "learning",
    "level": "",
    "url": "https://jobs.ashbyhq.com/rhoda-ai/985ceeb2-1fa7-44ab-b2d4-487c9516970b",
    "posted": "2026-05-18",
@@ -67551,7 +66267,9 @@
    },
    "usPerson": false,
    "read": true,
-   "skills": [],
+   "skills": [
+    "cuda"
+   ],
    "years": null,
    "phd": true,
    "openings": 1,
@@ -69743,37 +68461,6 @@
    "firstSeen": "2026-04-17"
   },
   {
-   "feed": "ashby/skydio",
-   "id": "b053b0e2-005c-4e77-95f3-26c7354e6095",
-   "company": "Skydio",
-   "title": "Field Support Representative - National Security",
-   "cat": "software",
-   "level": "",
-   "url": "https://jobs.ashbyhq.com/skydio/b053b0e2-005c-4e77-95f3-26c7354e6095",
-   "posted": "2026-04-17",
-   "places": [
-    "US Remote"
-   ],
-   "areas": [
-    "us"
-   ],
-   "work": "Remote",
-   "pay": {
-    "lo": 100000,
-    "hi": 120000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "linux"
-   ],
-   "years": 3,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-04-17"
-  },
-  {
    "feed": "ashby/humanoid",
    "id": "bf4c34c3-541d-4497-8aa3-9fae8f82e396",
    "company": "Humanoid",
@@ -71177,16 +69864,16 @@
   },
   {
    "feed": "greenhouse/motional",
-   "id": "7547350003",
+   "id": "7547346003",
    "company": "Motional",
    "title": "Staff Motion Planning Engineer",
    "cat": "autonomy",
    "level": "Staff and principal",
-   "url": "https://motional.com/open-positions/?gh_jid=7547350003#/7547350003",
+   "url": "https://motional.com/open-positions/?gh_jid=7547346003#/7547346003",
    "posted": "2026-03-25",
    "places": [
-    "Boston, MA",
-    "Remote U.S."
+    "Remote U.S.",
+    "Boston, MA"
    ],
    "areas": [
     "boston",
@@ -71204,10 +69891,10 @@
     "cpp",
     "planning"
    ],
-   "years": 5,
+   "years": 2,
    "phd": true,
    "openings": 2,
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2026-12-31"
   },
   {
    "feed": "ashby/skydio",
@@ -72897,37 +71584,6 @@
    ],
    "years": 3,
    "phd": false,
-   "openings": 1,
-   "firstSeen": "2026-01-29"
-  },
-  {
-   "feed": "greenhouse/agilityrobotics",
-   "id": "5786075004",
-   "company": "Agility Robotics",
-   "title": "Senior Director, AI",
-   "cat": "learning",
-   "level": "Director and up",
-   "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=5786075004",
-   "posted": "2026-01-29",
-   "places": [
-    "Remote"
-   ],
-   "areas": [],
-   "work": "Remote",
-   "pay": {
-    "lo": 257000,
-    "hi": 402000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [
-    "rl",
-    "cv",
-    "sim"
-   ],
-   "years": 8,
-   "phd": true,
    "openings": 1,
    "firstSeen": "2026-01-29"
   },
@@ -77234,36 +75890,6 @@
    "phd": false,
    "openings": 1,
    "firstSeen": "2025-07-16"
-  },
-  {
-   "feed": "lever/zoox",
-   "id": "8df66250-f2bd-4e4f-a807-239916ce84e6",
-   "company": "Zoox",
-   "title": "Software Engineering Manager - Service Platform",
-   "cat": "software",
-   "level": "Manager",
-   "url": "https://jobs.lever.co/zoox/8df66250-f2bd-4e4f-a807-239916ce84e6",
-   "posted": "2025-07-08",
-   "places": [
-    "Foster City, CA"
-   ],
-   "areas": [
-    "bay",
-    "us"
-   ],
-   "work": "Hybrid",
-   "pay": {
-    "lo": 230000,
-    "hi": 315000,
-    "cur": "$"
-   },
-   "usPerson": false,
-   "read": true,
-   "skills": [],
-   "years": 10,
-   "phd": false,
-   "openings": 1,
-   "firstSeen": "2025-07-08"
   }
  ]
 }
